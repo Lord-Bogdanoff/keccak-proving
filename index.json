@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Exact DAG-deduplicated Keccak-256 Merkle multi-proof permutation bound, attainability, and collision soundness",
       "status": "credited",
-      "points": "240",
+      "points": "280",
       "walletTotalPoints": {
         "impact_points": "0",
         "initial_points": "240",
@@ -35,15 +35,15 @@
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "40",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-178-d184fd7c34df-1206f61cca59",
-        "status": "provisional",
+        "status": "settled",
         "budget": 60,
         "band_points": 20,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "20",
+        "returned_points": "40",
         "allocations": [
           {
             "band": 1,
@@ -59,7 +59,7 @@
       ],
       "report": "reports/pr-178-d184fd7c34df-1206f61cca59.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47781469667",
-      "updatedAt": "2026-12-07T10:17:39.482Z",
+      "updatedAt": "2026-12-07T10:17:45.822Z",
       "commentId": 7476288026,
       "needsResume": true
     },
