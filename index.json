@@ -15,6 +15,23 @@
       "title": "Canonical assignment of executed Keccak calls to committed rows with full-state agreement in both leanVM cell layouts",
       "status": "credited",
       "points": "400",
+      "walletTotalPoints": {
+        "impact_points": "1671",
+        "initial_points": "12737",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "14408",
+        "problem": "keccak-proving",
+        "returned_points": "1617",
+        "total_award_budgets": "50200",
+        "total_awarded": "49800",
+        "total_impact_points": "2505",
+        "total_initial_points": "47295",
+        "total_note_points": "10200",
+        "total_reserved_points": "400",
+        "total_returned_points": "5095",
+        "transferable": false
+      },
       "awardBudget": "400",
       "initialPaid": "320",
       "impactReserve": "80",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-269-535a11edaf7b-40e536271ddc.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47799808453",
-      "updatedAt": "2026-12-07T12:22:10.052Z",
+      "updatedAt": "2026-12-07T12:22:16.377Z",
       "commentId": 7479025924,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-254-e87bcf0ed412-133bf1da7106",
