@@ -15,13 +15,30 @@
       "title": "Adaptive soundness of the stacked WHIR opening used by the pinned Keccak verifier",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "1671",
+        "initial_points": "12337",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "14008",
+        "problem": "keccak-proving",
+        "returned_points": "1537",
+        "total_award_budgets": "48600",
+        "total_awarded": "48260",
+        "total_impact_points": "2425",
+        "total_initial_points": "45835",
+        "total_note_points": "10200",
+        "total_reserved_points": "340",
+        "total_returned_points": "4915",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-260-1d92ccf2c751-9a0e43b6f78c.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47783259246",
-      "updatedAt": "2026-12-07T10:32:34.747Z",
+      "updatedAt": "2026-12-07T10:32:41.269Z",
       "commentId": 7476639127,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-228-a08faf78d023-9e519c94ca8d",
