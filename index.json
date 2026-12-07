@@ -20,13 +20,30 @@
       "impactReserve": "80",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-326-be80fb31e16c-65a1ccf23820",
+        "status": "provisional",
+        "budget": 80,
+        "band_points": 26,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-10-aa398be78c2d-f6c115ff234a",
+            "points": "26",
+            "reason_excerpt": "The downstream proof uses pr-10's Bound24 definitions (State, Lane, constants, circuitRound, permutation, Bound) in its proof body. keccakStep is defined directly from circuitRound and constants, and keccakAt_24 is proved by unfolding permutation as a fold over constants. The result also includes Bound24.result as its first conjunct, so the 1,600-AND/round and 38,400-AND/permutation bounds are reused directly. This is real but modest infrastructure use. It pins the generic checkpointing theory to the concrete Keccak permutation and gives the cost-table instantiation. The core mathematics (the ",
+            "reason_hash": "91055120fe61de01cc0eddeebfae7caae202d123bba9960f865d40089353da85"
+          }
+        ],
+        "reason": "Only one eligible dependency exists, pr-10. It was verified as used in the proof body and is meaningfully integrated, because the step function, the 24-round trajectory equivalence, and the AND-bound conjunct all rest on it. However, the main new theorems are generic over the step function, so pr-10 is a replaceable instantiation target rather than essential to the core mathematics. A modest band 1 is awarded and the rest of the reserve is not spent."
+      },
       "dependencies": [
         "pr-10-aa398be78c2d-f6c115ff234a"
       ],
       "report": "reports/pr-326-be80fb31e16c-65a1ccf23820.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47941464467",
-      "updatedAt": "2026-12-07T23:52:00.300Z",
+      "updatedAt": "2026-12-07T23:52:08.420Z",
       "commentId": 7499049370,
       "needsResume": true
     },
