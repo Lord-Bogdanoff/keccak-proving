@@ -15,18 +15,38 @@
       "title": "All 24 rounds of Keccak-f[1600] need at least 1,621 binary AND gates",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "300",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "47800",
+        "total_awarded": "47460",
+        "total_impact_points": "2306",
+        "total_initial_points": "45154",
+        "total_note_points": "10200",
+        "total_reserved_points": "340",
+        "total_returned_points": "4874",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "300",
       "impactReserve": "0",
       "reserveReturned": "0",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-257-00ec71c48275-55bdc05b9361",
+        "status": "not-requested"
+      },
       "dependencies": [],
       "report": "reports/pr-257-00ec71c48275-55bdc05b9361.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47780652777",
-      "updatedAt": "2026-12-07T09:34:52.217Z",
+      "updatedAt": "2026-12-07T09:34:59.084Z",
       "commentId": 7476275256,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-256-35bfc280aba5-20a65fb56d27",
