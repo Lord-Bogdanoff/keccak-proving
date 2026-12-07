@@ -15,6 +15,23 @@
       "title": "leanVM's Keccak GKR opening slot_weights: each segment's 1600-bit block lands at its slots, and the verifier's row contracts the slot kernel against it",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "2300",
+        "problem": "keccak-proving",
+        "returned_points": "400",
+        "total_award_budgets": "54875",
+        "total_awarded": "54475",
+        "total_impact_points": "2564",
+        "total_initial_points": "51911",
+        "total_note_points": "10575",
+        "total_reserved_points": "400",
+        "total_returned_points": "5896",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-241-627b137748c8-928d42cc82bb.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47906752266",
-      "updatedAt": "2026-12-07T20:53:38.561Z",
+      "updatedAt": "2026-12-07T20:53:44.440Z",
       "commentId": 7494435480,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-317-91f0d7fb25e5-62ed580b5843",
