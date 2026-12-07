@@ -15,6 +15,23 @@
       "title": "leanVM's Keccak GKR proof, its first challenge: a wrong output word survives at most k/|E| points, and grinding_bits(k) reaches 125 bits",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "139",
+        "initial_points": "5809",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "5948",
+        "problem": "keccak-proving",
+        "returned_points": "849",
+        "total_award_budgets": "56675",
+        "total_awarded": "56275",
+        "total_impact_points": "2564",
+        "total_initial_points": "53711",
+        "total_note_points": "10575",
+        "total_reserved_points": "400",
+        "total_returned_points": "6256",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-210-6a0df110f244-4e4858b8dddf.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47936716194",
-      "updatedAt": "2026-12-07T23:30:06.081Z",
+      "updatedAt": "2026-12-07T23:30:12.144Z",
       "commentId": 7498436556,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-325-ae9027ef63ee-a38c3897415f",
