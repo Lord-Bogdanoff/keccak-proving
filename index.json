@@ -15,6 +15,23 @@
       "title": "leanVM's Keccak GKR prover, fill's padding and absent segments: the copied table is the claim's, its values pr-166's, N - W - 1 row passes saved",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "139",
+        "initial_points": "5509",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "5648",
+        "problem": "keccak-proving",
+        "returned_points": "789",
+        "total_award_budgets": "56375",
+        "total_awarded": "55975",
+        "total_impact_points": "2564",
+        "total_initial_points": "53411",
+        "total_note_points": "10575",
+        "total_reserved_points": "400",
+        "total_returned_points": "6196",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [
         "pr-166-6d46411fcb61-b88c467a78ba",
@@ -22,9 +39,9 @@
       ],
       "report": "reports/pr-207-e5795b9dc8c7-e1eacc986da3.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47929497130",
-      "updatedAt": "2026-12-07T22:39:21.424Z",
+      "updatedAt": "2026-12-07T22:39:27.704Z",
       "commentId": 7496707483,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-197-92724dbfbe24-601f85b243ba",
