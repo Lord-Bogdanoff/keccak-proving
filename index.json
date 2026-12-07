@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "One native Annex C challenge separates every Boolean pack before and after normalization",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-271-ac672c0d1ce2-8a337febe9c3"
+      ],
       "report": "reports/pr-288-b26c6d63a8da-d4cb2582d849.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47862283791",
-      "updatedAt": "2026-12-07T16:19:01.679Z",
+      "updatedAt": "2026-12-07T16:19:08.229Z",
       "commentId": 7488061750,
       "needsResume": true
     },
