@@ -20,13 +20,29 @@
       "impactReserve": "60",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-178-d184fd7c34df-1206f61cca59",
+        "status": "provisional",
+        "budget": 60,
+        "band_points": 20,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-10-aa398be78c2d-f6c115ff234a",
+            "points": "20",
+            "reason": "The downstream proof directly uses pr-10’s verified 38,400-AND bound and pinned Keccak permutation to anchor its Merkle compression function. This is useful formal infrastructure, but the bound is established independently of the new DAG mathematics, is a known upper bound, and the downstream AND-gate savings translation is informal; band 1 is appropriate."
+          }
+        ],
+        "reason": "Award only modest infrastructure impact for the concrete, verified reuse of pr-10. The downstream submission’s substantive DAG bound and related results are its own work, so no further allocation is justified."
+      },
       "dependencies": [
         "pr-10-aa398be78c2d-f6c115ff234a"
       ],
       "report": "reports/pr-178-d184fd7c34df-1206f61cca59.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47780741399",
-      "updatedAt": "2026-12-07T09:59:53.412Z",
+      "updatedAt": "2026-12-07T09:59:59.943Z",
       "commentId": 7476288026,
       "needsResume": true
     },
