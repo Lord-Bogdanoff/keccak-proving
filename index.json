@@ -15,6 +15,23 @@
       "title": "leanVM's commit_states write side: div_ceil chunks, one reused padding block, and the exact slots*n column-major layout",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2000",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "2000",
+        "problem": "keccak-proving",
+        "returned_points": "340",
+        "total_award_budgets": "48900",
+        "total_awarded": "48560",
+        "total_impact_points": "2425",
+        "total_initial_points": "46135",
+        "total_note_points": "10200",
+        "total_reserved_points": "340",
+        "total_returned_points": "4975",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-262-9fb8fc09542d-de186f957433.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47789297703",
-      "updatedAt": "2026-12-07T11:09:24.848Z",
+      "updatedAt": "2026-12-07T11:09:31.826Z",
       "commentId": 7477509860,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-252-3fed5d1ba0b7-04cc3f6bcd24",
