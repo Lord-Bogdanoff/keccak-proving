@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Adaptive soundness of compressed Annex C rounds against the honest prover row table",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -23,7 +23,7 @@
       ],
       "report": "reports/pr-316-0db8580b626a-46fc209aced1.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47930233712",
-      "updatedAt": "2026-12-07T22:45:09.709Z",
+      "updatedAt": "2026-12-07T22:45:16.131Z",
       "commentId": 7497597627,
       "needsResume": true
     },
