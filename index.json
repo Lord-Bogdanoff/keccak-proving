@@ -1,6 +1,29 @@
 {
   "entries": [
     {
+      "id": "pr-272-01b4806bd781-3cdc46fef574",
+      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
+      "chainId": 61999,
+      "repository": "MuncleUscles/keccak-proving",
+      "pr": 272,
+      "head": "01b4806bd78122e0e876846a29a7f1f8c5012306",
+      "wallet": "0xAbfc1b8Bd5dd1a9C3383cf60c9388f35558B9BAD",
+      "policy": "17f7d25457629c32bb42468c3f573a492fb2d72f81e4b1fd6d9e46575bc386f5",
+      "protocolCommit": "655be451377981d57376876837ac25646b4570f3",
+      "evidenceKind": "research-note",
+      "verification": "not-formal",
+      "title": "Third-round selector spaces save 161,877 ANDs across all byte suffixes",
+      "status": "verifying",
+      "points": "0",
+      "impact": null,
+      "dependencies": [],
+      "report": "reports/pr-272-01b4806bd781-3cdc46fef574.json",
+      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47906304242",
+      "updatedAt": "2026-12-07T20:20:28.637Z",
+      "commentId": 7490434084,
+      "needsResume": true
+    },
+    {
       "id": "pr-313-955daa470411-ee0424711701",
       "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
       "chainId": 61999,
@@ -320,27 +343,6 @@
       "updatedAt": "2026-12-07T18:45:14.848Z",
       "commentId": 7491374436,
       "needsResume": false
-    },
-    {
-      "id": "pr-272-01b4806bd781-3cdc46fef574",
-      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
-      "chainId": 61999,
-      "repository": "MuncleUscles/keccak-proving",
-      "pr": 272,
-      "head": "01b4806bd78122e0e876846a29a7f1f8c5012306",
-      "wallet": "0xAbfc1b8Bd5dd1a9C3383cf60c9388f35558B9BAD",
-      "policy": "17f7d25457629c32bb42468c3f573a492fb2d72f81e4b1fd6d9e46575bc386f5",
-      "protocolCommit": "655be451377981d57376876837ac25646b4570f3",
-      "title": "Submission PR #272",
-      "status": "verifying",
-      "points": "0",
-      "impact": null,
-      "dependencies": [],
-      "report": "reports/pr-272-01b4806bd781-3cdc46fef574.json",
-      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47879441545",
-      "updatedAt": "2026-12-07T18:21:10.148Z",
-      "commentId": 7490434084,
-      "needsResume": true
     },
     {
       "id": "pr-303-222ec1ee3260-a2c092ced6db",
