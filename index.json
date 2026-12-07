@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "leanVM's Keccak GKR prover, open_inputs end to end: the opening at [low, pack] is the input claim with instance weights eq(low, .)",
       "status": "credited",
-      "points": "400",
+      "points": "401",
       "walletTotalPoints": {
         "impact_points": "40",
         "initial_points": "3868",
@@ -35,15 +35,15 @@
       "awardBudget": "500",
       "initialPaid": "400",
       "impactReserve": "100",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "1",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-184-af237da4b022-17f0a7bde3d0",
-        "status": "provisional",
+        "status": "settled",
         "budget": 100,
         "band_points": 33,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "99",
+        "returned_points": "1",
         "allocations": [
           {
             "band": 2,
@@ -66,7 +66,7 @@
       ],
       "report": "reports/pr-184-af237da4b022-17f0a7bde3d0.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47780741399",
-      "updatedAt": "2026-12-07T10:02:30.438Z",
+      "updatedAt": "2026-12-07T10:02:36.523Z",
       "commentId": 7474071014,
       "needsResume": true
     },
