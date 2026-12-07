@@ -15,13 +15,30 @@
       "title": "AND lower bounds for three full-round Keccak checkpoint interfaces",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "52900",
+        "total_awarded": "52500",
+        "total_impact_points": "2564",
+        "total_initial_points": "49936",
+        "total_note_points": "10500",
+        "total_reserved_points": "400",
+        "total_returned_points": "5516",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-295-6fbcdde9ff7b-28a75b0c9dd7.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47864887363",
-      "updatedAt": "2026-12-07T17:16:18.551Z",
+      "updatedAt": "2026-12-07T17:16:26.110Z",
       "commentId": 7488421706,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-280-13005dd04d21-e29a3a188c00",
