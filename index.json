@@ -15,6 +15,23 @@
       "title": "Exact collision fibers of leanVM’s sixteen-challenge Keccak ring switch",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "1651",
+        "initial_points": "12337",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "13988",
+        "problem": "keccak-proving",
+        "returned_points": "1537",
+        "total_award_budgets": "46500",
+        "total_awarded": "46160",
+        "total_impact_points": "2306",
+        "total_initial_points": "43854",
+        "total_note_points": "9900",
+        "total_reserved_points": "340",
+        "total_returned_points": "4674",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-249-0ccbc7a87d2a-8b7203605888.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47767381755",
-      "updatedAt": "2026-12-07T07:46:54.446Z",
+      "updatedAt": "2026-12-07T07:47:00.429Z",
       "commentId": 7474344901,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-248-9aaa0eabf18c-d0e82edaf5b5",
