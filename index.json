@@ -15,20 +15,40 @@
       "title": "Two full Keccak-f[1600] rounds require at least 1,669 AND gates in unrestricted circuits",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "900",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "900",
+        "problem": "keccak-proving",
+        "returned_points": "120",
+        "total_award_budgets": "46200",
+        "total_awarded": "45860",
+        "total_impact_points": "2306",
+        "total_initial_points": "43554",
+        "total_note_points": "9900",
+        "total_reserved_points": "340",
+        "total_returned_points": "4614",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "300",
       "impactReserve": "0",
       "reserveReturned": "0",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-247-963214cdd905-a51f03f07cda",
+        "status": "not-requested"
+      },
       "dependencies": [
         "pr-69-e89cce226fc5-1eac7212c72d"
       ],
       "report": "reports/pr-247-963214cdd905-a51f03f07cda.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47764033613",
-      "updatedAt": "2026-12-07T06:57:04.083Z",
+      "updatedAt": "2026-12-07T06:57:10.240Z",
       "commentId": 7473855192,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-193-5e21f1b09ff7-ff2a4f15ef42",
