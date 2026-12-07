@@ -20,13 +20,30 @@
       "impactReserve": "100",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-288-b26c6d63a8da-d4cb2582d849",
+        "status": "provisional",
+        "budget": 100,
+        "band_points": 33,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-271-ac672c0d1ce2-8a337febe9c3",
+            "points": "33",
+            "reason_excerpt": "Useful but replaceable infrastructure. The credited record establishes that 'the sum of the sixteen pinned packing weights is nonzero at every challenge' and evaluates 'the literal verifier power table and masks.' The downstream proof substantively uses its code_eq lemma to identify native weights with polynomial evaluation, and its deployed nonvanishing theorem to cancel the normalization denominator. However, on the downstream's good-challenge region, raw Boolean-pack injectivity already implies that the weight sum is nonzero by comparing the all-one and all-zero packs. Thus the imported non",
+            "reason_hash": "97f895d2e80dd42612506974a8ff1bff6f0eeef5b41c77e32df9f54621be0e34"
+          }
+        ],
+        "reason": "Award one band, paying 33 points from the existing 100-point reserve. The evidence demonstrates concrete proof-body reuse, not merely citation, but its mathematical replaceability limits the award to band1. There is no demonstrated basis for additional credit through artificial splitting, circular attribution, or duplicated components. The remaining 67 reserve points return to the downstream contributor; the existing 400-point upfront payout remains unchanged. No additional points or recursive propagation are authorized."
+      },
       "dependencies": [
         "pr-271-ac672c0d1ce2-8a337febe9c3"
       ],
       "report": "reports/pr-288-b26c6d63a8da-d4cb2582d849.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47862283791",
-      "updatedAt": "2026-12-07T16:28:06.859Z",
+      "updatedAt": "2026-12-07T16:28:14.014Z",
       "commentId": 7488061750,
       "needsResume": true
     },
