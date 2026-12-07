@@ -15,6 +15,23 @@
       "title": "leanVM keccak_gkr bit-position permutation (positions.rs) refines EthLib full 24-round Keccak-f[1600] on all 2^1600 states",
       "status": "credited",
       "points": "400",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "400",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "400",
+        "problem": "keccak-proving",
+        "returned_points": "80",
+        "total_award_budgets": "57075",
+        "total_awarded": "56675",
+        "total_impact_points": "2564",
+        "total_initial_points": "54111",
+        "total_note_points": "10575",
+        "total_reserved_points": "400",
+        "total_returned_points": "6336",
+        "transferable": false
+      },
       "awardBudget": "400",
       "initialPaid": "320",
       "impactReserve": "80",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-322-8c8d518098d7-97861c90058e.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47938934192",
-      "updatedAt": "2026-12-07T23:39:35.390Z",
+      "updatedAt": "2026-12-07T23:39:42.673Z",
       "commentId": 7498721319,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-210-6a0df110f244-4e4858b8dddf",
