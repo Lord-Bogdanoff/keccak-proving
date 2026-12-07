@@ -15,13 +15,30 @@
       "title": "Third-round selector spaces save 161,877 ANDs across all byte suffixes",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "54575",
+        "total_awarded": "54175",
+        "total_impact_points": "2564",
+        "total_initial_points": "51611",
+        "total_note_points": "10575",
+        "total_reserved_points": "400",
+        "total_returned_points": "5836",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-272-01b4806bd781-3cdc46fef574.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47906304242",
-      "updatedAt": "2026-12-07T20:27:42.043Z",
+      "updatedAt": "2026-12-07T20:27:48.856Z",
       "commentId": 7490434084,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-313-955daa470411-ee0424711701",
