@@ -15,18 +15,38 @@
       "title": "Exact replay cost for checkpoint-limited Keccak-256 prefix tries",
       "status": "credited",
       "points": "75",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "75",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "75",
+        "points": "75",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "52975",
+        "total_awarded": "52575",
+        "total_impact_points": "2564",
+        "total_initial_points": "50011",
+        "total_note_points": "10575",
+        "total_reserved_points": "400",
+        "total_returned_points": "5516",
+        "transferable": false
+      },
       "awardBudget": "75",
       "initialPaid": "75",
       "impactReserve": "0",
       "reserveReturned": "0",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-296-15b2064f8f40-823572d674c5",
+        "status": "not-requested"
+      },
       "dependencies": [],
       "report": "reports/pr-296-15b2064f8f40-823572d674c5.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47865450142",
-      "updatedAt": "2026-12-07T17:30:13.214Z",
+      "updatedAt": "2026-12-07T17:30:20.851Z",
       "commentId": 7488497180,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-205-8e1d646955a1-be471c3df598",
