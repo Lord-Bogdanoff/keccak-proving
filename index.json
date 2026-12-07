@@ -20,14 +20,36 @@
       "impactReserve": "100",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-184-af237da4b022-17f0a7bde3d0",
+        "status": "provisional",
+        "budget": 100,
+        "band_points": 33,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-174-a1149aa6fc90-37d0243a12d3",
+            "points": "66",
+            "reason": "The downstream proof applies clause 3 of the slice specification in both opening stages to replace the implemented transpose-and-BitFold computation with explicit weighted sums of committed bits. This supplies the implementation-specific bridge needed for both the input-claim identity and the committed-column evaluation. Replacing it would require reconstructing the nontrivial bit-sliced correctness argument, not merely substituting routine algebra. This merits substantive formalization-reuse credit, not mathematical discovery credit; the internally supporting transpose and table results receive no separate awards."
+          },
+          {
+            "band": 1,
+            "id": "pr-176-7098d9fc14a9-fecb7499cdf2",
+            "points": "33",
+            "reason": "The downstream proof uses clause 1 to identify serial table entries at pack and instance points with equality-polynomial weights, and clause 2 at split length four to combine those weights at index 16*y+i into the returned opening point. These are concrete, useful proof steps, but the table invariant and tensor identity are replaceable known infrastructure. The unused marginalization clause earns no additional credit."
+          }
+        ],
+        "reason": "The evidence establishes two distinct mathematical dependencies rather than citation-only use. The slice implementation specification and equality-table identities have coherent separate roles; the supplied dependency structure shows neither circular attribution nor duplicate awards for the same step. Three bands total pay 99 points from the existing 100-point reserve, returning the remaining 1 point to the downstream contributor. The upfront payout and fixed total budget remain unchanged, with no recursive propagation."
+      },
       "dependencies": [
         "pr-174-a1149aa6fc90-37d0243a12d3",
         "pr-176-7098d9fc14a9-fecb7499cdf2"
       ],
       "report": "reports/pr-184-af237da4b022-17f0a7bde3d0.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47780692471",
-      "updatedAt": "2026-12-07T09:43:23.085Z",
+      "updatedAt": "2026-12-07T09:43:29.961Z",
       "commentId": 7474071014,
       "needsResume": true
     },
