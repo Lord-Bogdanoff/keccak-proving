@@ -15,6 +15,23 @@
       "title": "leanVM experimental Keccak GKR prover, PowerBasis and carry-less accumulation: byte_sums, PolyEval, to_poly, carry, and add_mul",
       "status": "credited",
       "points": "400",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "400",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "400",
+        "problem": "keccak-proving",
+        "returned_points": "80",
+        "total_award_budgets": "46900",
+        "total_awarded": "46560",
+        "total_impact_points": "2306",
+        "total_initial_points": "44254",
+        "total_note_points": "9900",
+        "total_reserved_points": "340",
+        "total_returned_points": "4754",
+        "transferable": false
+      },
       "awardBudget": "400",
       "initialPaid": "320",
       "impactReserve": "80",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-246-1b4845923e26-324c5cac44cc.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47769189974",
-      "updatedAt": "2026-12-07T08:04:24.650Z",
+      "updatedAt": "2026-12-07T08:04:31.345Z",
       "commentId": 7474609973,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-249-0ccbc7a87d2a-8b7203605888",
