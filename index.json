@@ -15,6 +15,23 @@
       "title": "The round before the last needs 24 AND gates per slice, not 25: the last two rounds read through 256 bits cost 1,792 gates, 64 fewer",
       "status": "credited",
       "points": "500",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1360",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1360",
+        "problem": "keccak-proving",
+        "returned_points": "240",
+        "total_award_budgets": "54075",
+        "total_awarded": "53675",
+        "total_impact_points": "2564",
+        "total_initial_points": "51111",
+        "total_note_points": "10575",
+        "total_reserved_points": "400",
+        "total_returned_points": "5736",
+        "transferable": false
+      },
       "awardBudget": "500",
       "initialPaid": "400",
       "impactReserve": "100",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-284-751b173f1fc2-d52d55797f98.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47889061071",
-      "updatedAt": "2026-12-07T19:17:29.604Z",
+      "updatedAt": "2026-12-07T19:17:36.522Z",
       "commentId": 7491744602,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-307-4a64b9c7b6ad-588714c99e35",
