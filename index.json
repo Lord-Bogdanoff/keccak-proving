@@ -20,13 +20,29 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-254-e87bcf0ed412-133bf1da7106",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-204-6a156b63a9c6-06f429a48982",
+            "points": "80",
+            "reason": "The verified proof body of pr-254 (FieldCut.saturation) calls EvenField.result on the a-channel pure-field packing extracted from ker P, for a ≥ 6. That gives 2a+1 ≤ [K:F₂], which contradicts [K:F₂] = 2a. This single step produces the 'a ≤ 5' conclusion, i.e. the degree-ten ceiling, which is part of the downstream claim. The step is not routine infrastructure: it applies a non-trivial lower bound that excludes the equality case, and the downstream argument has no other source for it. The elementary one-coordinate bound only gives 2(r+1) ≤ [K:F₂]+1, and the rank and field_cut arguments do not bound a. The reuse is one load-bearing invocation rather than broad or recurring use, and the rest of pr-254 (coordinate selection, rank bounds, field_cut, split/recover) is independent of pr-204. That makes it substantive but not unusually strong, so band 2 rather than band 3. The credit is not for splitting or citation, and there is no circular attribution. The same standard applies whether the two contributions share an author or identity."
+          }
+        ],
+        "reason": "Only pr-204 is eligible. The downstream pr-254 verifiably uses its main theorem in its proof body to derive a ≤ 5, and the proof leans on it for a real conclusion. The use is a single but essential step with no cheap replacement, which fits band 2 (40 points per band, so 80 points) and not band 3. This stays within the three-band ceiling, and the remaining reserve returns to the downstream contributor. Wallet and account arrangements, self-reuse and claimed independence did not affect the outcome."
+      },
       "dependencies": [
         "pr-204-6a156b63a9c6-06f429a48982"
       ],
       "report": "reports/pr-254-e87bcf0ed412-133bf1da7106.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47791382350",
-      "updatedAt": "2026-12-07T11:36:05.634Z",
+      "updatedAt": "2026-12-07T11:36:11.648Z",
       "commentId": 7477812256,
       "needsResume": true
     },
