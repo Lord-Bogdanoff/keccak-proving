@@ -15,6 +15,23 @@
       "title": "leanVM's run_block keep trace as its append loop: 25 slices, bounded getElem per offset, and the committed state under depth*m <= 24",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1700",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1700",
+        "problem": "keccak-proving",
+        "returned_points": "280",
+        "total_award_budgets": "47500",
+        "total_awarded": "47160",
+        "total_impact_points": "2306",
+        "total_initial_points": "44854",
+        "total_note_points": "9900",
+        "total_reserved_points": "340",
+        "total_returned_points": "4874",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-256-35bfc280aba5-20a65fb56d27.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47778940754",
-      "updatedAt": "2026-12-07T09:20:38.751Z",
+      "updatedAt": "2026-12-07T09:20:45.098Z",
       "commentId": 7476022299,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-251-d4138c1c3642-9ec96509b148",
