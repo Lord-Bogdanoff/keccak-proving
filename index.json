@@ -15,6 +15,23 @@
       "title": "leanVM's verifier linear_transpose: the three loops are the weight adjoint of theta, rho and pi, at the pinned tables",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2000",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "2000",
+        "problem": "keccak-proving",
+        "returned_points": "340",
+        "total_award_budgets": "53275",
+        "total_awarded": "52875",
+        "total_impact_points": "2564",
+        "total_initial_points": "50311",
+        "total_note_points": "10575",
+        "total_reserved_points": "400",
+        "total_returned_points": "5576",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-226-4fbd9c897cf8-2ca884f4f70e.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47886336429",
-      "updatedAt": "2026-12-07T18:45:07.987Z",
+      "updatedAt": "2026-12-07T18:45:14.848Z",
       "commentId": 7491374436,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-272-01b4806bd781-3cdc46fef574",
