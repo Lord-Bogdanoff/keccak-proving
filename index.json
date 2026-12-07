@@ -15,6 +15,23 @@
       "title": "leanVM's pinned RMFE_EMBED and RMFE_PROJECT: a 16-in-24 packing for every input, and the sixteen masks are forced",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "560",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "560",
+        "problem": "keccak-proving",
+        "returned_points": "80",
+        "total_award_budgets": "52900",
+        "total_awarded": "52500",
+        "total_impact_points": "2564",
+        "total_initial_points": "49936",
+        "total_note_points": "10500",
+        "total_reserved_points": "400",
+        "total_returned_points": "5516",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-273-c45483b3c4b4-d7b87b5e047d.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47863856800",
-      "updatedAt": "2026-12-07T16:47:36.727Z",
+      "updatedAt": "2026-12-07T16:47:43.379Z",
       "commentId": 7488740553,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-288-b26c6d63a8da-d4cb2582d849",
