@@ -15,13 +15,30 @@
       "title": "k = 64 GF(2) RMFE lower bound: no additive encoder/decoder into GaloisField 2 m for m <= 104 (Challenge I-E, rmfe_k64_gf2_lower_105)",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "20",
+        "initial_points": "400",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "420",
+        "problem": "keccak-proving",
+        "returned_points": "80",
+        "total_award_budgets": "54575",
+        "total_awarded": "54175",
+        "total_impact_points": "2564",
+        "total_initial_points": "51611",
+        "total_note_points": "10575",
+        "total_reserved_points": "400",
+        "total_returned_points": "5836",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-317-91f0d7fb25e5-62ed580b5843.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47906671920",
-      "updatedAt": "2026-12-07T20:44:52.948Z",
+      "updatedAt": "2026-12-07T20:44:59.372Z",
       "commentId": 7494425652,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-315-b8d1d72433f2-1645d2de145d",
