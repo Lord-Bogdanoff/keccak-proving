@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM's verifier along: the five-column shift is the pinned lane map's near/wire, a free cyclic action keeping every row and slice",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "statement or artifact already reserved credited or historical",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-224-612d5b4cd393-f5d591ef9618.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47932865667",
-      "updatedAt": "2026-12-07T23:00:50.180Z",
+      "updatedAt": "2026-12-07T23:00:54.418Z",
       "commentId": 7497937306,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-323-26048d06498d-2b0b3ee29f3a",
