@@ -15,13 +15,30 @@
       "title": "Auxiliary witness bits do not reduce the chi row's rank-1 constraint count: pr-110's open interval [3, 5] is exactly 5",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "46900",
+        "total_awarded": "46560",
+        "total_impact_points": "2306",
+        "total_initial_points": "44254",
+        "total_note_points": "9900",
+        "total_reserved_points": "340",
+        "total_returned_points": "4754",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-253-f3d1ba3335f6-df56640dfd55.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47774327954",
-      "updatedAt": "2026-12-07T08:19:40.703Z",
+      "updatedAt": "2026-12-07T08:19:47.628Z",
       "commentId": 7475344749,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-246-1b4845923e26-324c5cac44cc",
