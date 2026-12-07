@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM's Keccak GKR prover, the skip's pass: sums over held tasks are exact over every block and half, and N - W - 1 block passes cheaper",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-176-7098d9fc14a9-fecb7499cdf2"
+      ],
       "report": "reports/pr-205-155c94c71e39-585d5394cab4.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47831159562",
-      "updatedAt": "2026-12-07T13:33:16.218Z",
+      "updatedAt": "2026-12-07T13:33:21.565Z",
       "commentId": 7481044073,
       "needsResume": true
     },
