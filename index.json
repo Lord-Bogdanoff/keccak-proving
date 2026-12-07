@@ -15,6 +15,23 @@
       "title": "Profile-clique DP bound: no 8 pairwise-compatible CRT valuation profiles for 19 degree-12 center types",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "600",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "600",
+        "problem": "keccak-proving",
+        "returned_points": "60",
+        "total_award_budgets": "50500",
+        "total_awarded": "50100",
+        "total_impact_points": "2505",
+        "total_initial_points": "47595",
+        "total_note_points": "10200",
+        "total_reserved_points": "400",
+        "total_returned_points": "5155",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-250-4944e6917ff3-bb7522122864.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47801126949",
-      "updatedAt": "2026-12-07T12:39:47.497Z",
+      "updatedAt": "2026-12-07T12:39:54.490Z",
       "commentId": 7479210497,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-269-535a11edaf7b-40e536271ddc",
