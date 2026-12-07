@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM's Keccak first_nonce: the batched scan returns the least nonce whose masked output lane is zero",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "statement or artifact already reserved credited or historical",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-217-2b10fe9f6145-109bb7a59d8c.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47932942067",
-      "updatedAt": "2026-12-07T23:02:37.152Z",
+      "updatedAt": "2026-12-07T23:02:41.359Z",
       "commentId": 7497947241,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-224-612d5b4cd393-f5d591ef9618",
