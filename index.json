@@ -15,6 +15,23 @@
       "title": "leanVM's keccak_f_many: the gather/permute/scatter round trip permutes every state once, and the W-wide grouping is invisible",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1700",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1700",
+        "problem": "keccak-proving",
+        "returned_points": "280",
+        "total_award_budgets": "47200",
+        "total_awarded": "46860",
+        "total_impact_points": "2306",
+        "total_initial_points": "44554",
+        "total_note_points": "9900",
+        "total_reserved_points": "340",
+        "total_returned_points": "4814",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-223-c092dc8355b4-6d8598d51186.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47776697957",
-      "updatedAt": "2026-12-07T08:48:09.160Z",
+      "updatedAt": "2026-12-07T08:48:15.527Z",
       "commentId": 7475688158,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-250-efac0fd25d1e-42b087d3dca1",
