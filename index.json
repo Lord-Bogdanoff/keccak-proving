@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM's constraint forms: evaluation is a linear functional, and the layout's weight generator's powers are multiplicative",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "statement or artifact already reserved credited or historical",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-315-a33fa39545d8-4a3af1eeb15d.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47932992993",
-      "updatedAt": "2026-12-07T23:04:18.377Z",
+      "updatedAt": "2026-12-07T23:04:23.099Z",
       "commentId": 7497953944,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-217-2b10fe9f6145-109bb7a59d8c",
