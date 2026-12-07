@@ -15,6 +15,23 @@
       "title": "leanVM's eight-lane GF(2^64) products on x86: AVX2 and AVX-512 F64x8::product and clmul8_low equal the portable results",
       "status": "credited",
       "points": "600",
+      "walletTotalPoints": {
+        "impact_points": "139",
+        "initial_points": "5509",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "5648",
+        "problem": "keccak-proving",
+        "returned_points": "789",
+        "total_award_budgets": "55775",
+        "total_awarded": "55375",
+        "total_impact_points": "2564",
+        "total_initial_points": "52811",
+        "total_note_points": "10575",
+        "total_reserved_points": "400",
+        "total_returned_points": "6076",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-294-4a623c64dd7e-1e750729b68f.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47920055280",
-      "updatedAt": "2026-12-07T21:29:28.382Z",
+      "updatedAt": "2026-12-07T21:29:34.236Z",
       "commentId": 7496259704,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-224-3f9ece68357d-5687f3aedfae",
