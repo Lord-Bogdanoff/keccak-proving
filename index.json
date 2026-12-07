@@ -20,13 +20,29 @@
       "impactReserve": "80",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-112-0b96885abe8f-5c3050d7427e",
+        "status": "provisional",
+        "budget": 80,
+        "band_points": 26,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-10-aa398be78c2d-f6c115ff234a",
+            "points": "26",
+            "reason": "The downstream proof directly specializes the earlier verified round upper bound to round constant 1, supplying its unrestricted 1,600-AND bound. It also substantively uses the earlier round equations and gateSpan/MCAtMost definitions: the gate-dimension argument extracts the output-span condition to transfer mixed-difference independence into the 1,248-gate lower bound. This is useful, replaceable formal infrastructure for known mathematics, not discovery of the restricted rank bound. These uses warrant one combined award, not separate awards for definitions and the upper-bound specialization."
+          }
+        ],
+        "reason": "Award one band (26 points) from the existing 80-point reserve. The evidence demonstrates mathematical reuse beyond citation or import, but not impact beyond known infrastructure sufficient for a higher band. No circular attribution or artificial splitting is demonstrated; overlapping uses are counted once. The remaining 54 reserve points return to the downstream contributor. The 320-point upfront payout and fixed 400-point total budget remain unchanged, with no recursive propagation."
+      },
       "dependencies": [
         "pr-10-aa398be78c2d-f6c115ff234a"
       ],
       "report": "reports/pr-112-0b96885abe8f-5c3050d7427e.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47814739572",
-      "updatedAt": "2026-12-07T13:29:31.402Z",
+      "updatedAt": "2026-12-07T13:29:37.845Z",
       "commentId": 7449568389,
       "needsResume": true
     },
