@@ -15,15 +15,32 @@
       "title": "Exact normalized quadratics for every partially folded Annex C pack round",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "1730",
+        "initial_points": "13804",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "15534",
+        "problem": "keccak-proving",
+        "returned_points": "1804",
+        "total_award_budgets": "53275",
+        "total_awarded": "52875",
+        "total_impact_points": "2564",
+        "total_initial_points": "50311",
+        "total_note_points": "10575",
+        "total_reserved_points": "400",
+        "total_returned_points": "5576",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [
         "pr-271-ac672c0d1ce2-8a337febe9c3"
       ],
       "report": "reports/pr-306-4826c37a394a-e93eb2073fc6.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47887835228",
-      "updatedAt": "2026-12-07T18:56:25.428Z",
+      "updatedAt": "2026-12-07T18:56:34.246Z",
       "commentId": 7491576058,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-226-4fbd9c897cf8-2ca884f4f70e",
