@@ -20,7 +20,38 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-364-2eb36f1d197f-3d1899742721",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-146-b97df8b7ef9c-385e5250fb46",
+            "points": "31",
+            "reason_excerpt": "Substantive reuse of the modeled sumcheck bridge: one_layer invokes layer_rbr, whose reductions feed the 3(m+11) sumcheck and 2-point beta terms in sl_cnt. Completeness also uses roundPoly_deg, roundPoly_sum, roundPoly_eval and opened_eq. This saves reconstruction of protocol-specific infrastructure, but implements known reductions rather than demonstrating discovery-level impact.",
+            "reason_hash": "a6b61ed7e6a9597e39f3e085dc907622d8f6bb5e8c8b8f59cf15757989e6286b"
+          },
+          {
+            "band": 1,
+            "id": "pr-142-06dad4831ab2-d06efdbd1c63",
+            "points": "31",
+            "reason_excerpt": "The downstream proof invokes tau_step to obtain the 2D exceptional-tau bound used in sl_cnt. Its honest-prover construction separately uses deg_sent, honest_pass and eval_sent to establish acceptance. These are concrete soundness and completeness inputs, not merely imports. Credit is modest infrastructure impact and does not duplicate the beta reduction credited through pr-146.",
+            "reason_hash": "61aa6bc195083470aec1643913c91a046db5091fdee283f63a748ee1af3b0b4a"
+          },
+          {
+            "band": 1,
+            "id": "pr-138-d84b4a30ace4-15c9af301952",
+            "points": "31",
+            "reason_excerpt": "one_layer invokes gkr_layer for the honest layer equations and transport of opened values into the next Claim. The downstream er_rev proof uses rnd_spec to connect the composed round map to the concrete Keccak permutation. This supplies mathematical semantics essential to the stated result, while remaining replaceable formal infrastructure for an existing protocol.",
+            "reason_hash": "c16e78d063208bc24eaf5fcbe25d9d31b2fa83de09ba786cd5e4923a09219a8e"
+          }
+        ],
+        "reason": "Award three bands total, paying 93 points from the existing 95-point reserve; the remaining 2 points return to the downstream contributor. The upfront payout is unchanged. The bounded dependency excerpts and explicit downstream proof applications support distinct reuse of layer semantics, tau checking, and the sumcheck bridge. Their sequential relationship is not itself artificial splitting or circular attribution; overlapping beta functionality is counted only once. The evidence supports useful known infrastructure, not higher-band discovery or unusually strong impact. No recursive attributio"
+      },
       "dependencies": [
         "pr-146-b97df8b7ef9c-385e5250fb46",
         "pr-142-06dad4831ab2-d06efdbd1c63",
@@ -28,7 +59,7 @@
       ],
       "report": "reports/pr-364-2eb36f1d197f-3d1899742721.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48051908411",
-      "updatedAt": "2026-12-08T12:42:52.118Z",
+      "updatedAt": "2026-12-08T12:42:59.239Z",
       "commentId": 7507734529,
       "needsResume": true
     },
