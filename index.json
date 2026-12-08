@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "64-channel GF(2) polynomial RMFE requires width >= 107",
       "status": "credited",
-      "points": "1580",
+      "points": "2210",
       "walletTotalPoints": {
         "impact_points": "0",
         "initial_points": "5920",
@@ -35,15 +35,15 @@
       "awardBudget": "2525",
       "initialPaid": "1580",
       "impactReserve": "945",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "630",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-406-cbded1a4bc4e-7ffef4fa65bc",
-        "status": "provisional",
+        "status": "settled",
         "budget": 945,
         "band_points": 315,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "315",
+        "returned_points": "630",
         "allocations": [
           {
             "band": 1,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-406-cbded1a4bc4e-7ffef4fa65bc.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48184066070",
-      "updatedAt": "2026-12-08T23:14:24.183Z",
+      "updatedAt": "2026-12-08T23:14:31.844Z",
       "commentId": 7533217773,
       "needsResume": true
     },
