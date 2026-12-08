@@ -15,6 +15,23 @@
       "title": "leanVM's multilinear::fold binds the lowest row variable: the folded table's extension at r is the original's at (c, r)",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "139",
+        "initial_points": "7009",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "7148",
+        "problem": "keccak-proving",
+        "returned_points": "1089",
+        "total_award_budgets": "60375",
+        "total_awarded": "59880",
+        "total_impact_points": "2590",
+        "total_initial_points": "57290",
+        "total_note_points": "10575",
+        "total_reserved_points": "495",
+        "total_returned_points": "6875",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-312-599c1d3f1efa-ea858fb6842b.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47982113476",
-      "updatedAt": "2026-12-08T06:01:09.819Z",
+      "updatedAt": "2026-12-08T06:01:16.622Z",
       "commentId": 7507363591,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-347-41d62acc9552-00839de541a6",
