@@ -15,15 +15,32 @@
       "title": "leanVM's Keccak GKR proof, the committed outputs: output_words' scalar is the first claim's committed part, the claim is committed + last, spare slots unread",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "139",
+        "initial_points": "7009",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "7148",
+        "problem": "keccak-proving",
+        "returned_points": "1089",
+        "total_award_budgets": "60375",
+        "total_awarded": "59880",
+        "total_impact_points": "2590",
+        "total_initial_points": "57290",
+        "total_note_points": "10575",
+        "total_reserved_points": "495",
+        "total_returned_points": "6875",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [
         "pr-176-7098d9fc14a9-fecb7499cdf2"
       ],
       "report": "reports/pr-214-c233dccd9639-fd4793113fdc.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47986821622",
-      "updatedAt": "2026-12-08T08:14:22.314Z",
+      "updatedAt": "2026-12-08T08:14:29.422Z",
       "commentId": 7510166447,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-351-4a651098bee4-1a20cf78b0b7",
