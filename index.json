@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "One-block 64-byte Merkle EthLib keccak256 takes at most 36,992 AND gates",
       "status": "credited",
-      "points": "1460",
+      "points": "1733",
       "walletTotalPoints": {
         "impact_points": "0",
         "initial_points": "4067",
@@ -35,15 +35,15 @@
       "awardBudget": "2275",
       "initialPaid": "1460",
       "impactReserve": "815",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "273",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-404-b46c8c880999-f9cd28ab5aec",
-        "status": "provisional",
+        "status": "settled",
         "budget": 815,
         "band_points": 271,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "542",
+        "returned_points": "273",
         "allocations": [
           {
             "band": 2,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-404-b46c8c880999-f9cd28ab5aec.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48161829799",
-      "updatedAt": "2026-12-08T21:30:21.889Z",
+      "updatedAt": "2026-12-08T21:30:28.943Z",
       "commentId": 7531169727,
       "needsResume": true
     },
