@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM's challenge field: square is a*a, the conjugate is a ring homomorphism, the norm is multiplicative",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "statement or artifact already reserved credited or historical",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-345-e3d9a9cfc905-dbeb10e746f5.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47991946176",
-      "updatedAt": "2026-12-08T10:09:34.359Z",
+      "updatedAt": "2026-12-08T10:09:38.655Z",
       "commentId": 7513296213,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-354-703ae685b41f-6755c8bfaf78",
