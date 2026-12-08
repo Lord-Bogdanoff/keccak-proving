@@ -15,6 +15,23 @@
       "title": "Verify alias-safe in-place compaction for leanVM's Keccak multilinear fold",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "450",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "450",
+        "problem": "keccak-proving",
+        "returned_points": "30",
+        "total_award_budgets": "58850",
+        "total_awarded": "58450",
+        "total_impact_points": "2590",
+        "total_initial_points": "55860",
+        "total_note_points": "10575",
+        "total_reserved_points": "400",
+        "total_returned_points": "6665",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-344-881d7d5589bb-23a43e91e54b.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47968483545",
-      "updatedAt": "2026-12-08T03:51:33.539Z",
+      "updatedAt": "2026-12-08T03:51:38.252Z",
       "commentId": 7502938862,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-248-9aaa0eabf18c-826940149368",
