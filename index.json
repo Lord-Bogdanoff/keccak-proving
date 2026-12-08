@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Construct a region with simultaneous divisor-cut bounds at 32 channels and width 51",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-343-34432c9ed47e-5b398715def8.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47968856794",
-      "updatedAt": "2026-12-08T04:04:56.017Z",
+      "updatedAt": "2026-12-08T04:05:02.168Z",
       "commentId": 7503016767,
       "needsResume": true
     },
