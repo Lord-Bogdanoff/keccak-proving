@@ -20,13 +20,30 @@
       "impactReserve": "65",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-356-bbbfc228f0dd-da2848f8b135",
+        "status": "provisional",
+        "budget": 65,
+        "band_points": 21,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-69-e89cce226fc5-1eac7212c72d",
+            "points": "42",
+            "reason_excerpt": "Substantive mathematical reuse beyond routine infrastructure. The downstream certificate's formal statement is built directly on pr-69's definitions (mix, thetaTerm, response, inner, units, nb, pairPoint, TwoRoundRank.Idx, TwoRoundRank.V) and its proof term explicitly cites pr-69's TwoRoundRank.result as the verified anchor. The mask semantics (image of a unit vector under theta-rho-pi, shifted-mask chi response, off-diagonal mask test) are proved against these definitions, and the theorem's polar-response equalities (R(q0,q1)=e_{r0}, etc.) are stated in terms of pr-69's response function. Wit",
+            "reason_hash": "c81b9f94af26f19356911ed7e51f9c236adfb54d27491e0946512cfae44398ee"
+          }
+        ],
+        "reason": "The downstream result pr-356 is a formal Lean certificate for 401 delta-pair chains per Keccak lane. Its entire formal statement and proof are stated in pr-69's namespace and use pr-69's definitions (mix, thetaTerm, response, inner, units, nb, pairPoint) as the foundational objects. The proof term cites pr-69's TwoRoundRank.result directly as the verified anchor. The mask-checker semantics, image formulas, and response equalities are all proved against pr-69's types. This constitutes meaningful, non-replaceable reuse of pr-69's formal infrastructure. pr-69 is the only eligible dependency; pr-3"
+      },
       "dependencies": [
         "pr-69-e89cce226fc5-1eac7212c72d"
       ],
       "report": "reports/pr-356-bbbfc228f0dd-da2848f8b135.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47988895225",
-      "updatedAt": "2026-12-08T09:29:17.895Z",
+      "updatedAt": "2026-12-08T09:29:25.943Z",
       "commentId": 7506233345,
       "needsResume": true
     },
