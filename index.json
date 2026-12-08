@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Kernel-checked eighth-difference test certificates: 401 delta-pair chains for every output lane of three Keccak rounds",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-69-e89cce226fc5-1eac7212c72d"
+      ],
       "report": "reports/pr-356-bbbfc228f0dd-da2848f8b135.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47988895225",
-      "updatedAt": "2026-12-08T09:20:27.517Z",
+      "updatedAt": "2026-12-08T09:20:33.826Z",
       "commentId": 7506233345,
       "needsResume": true
     },
