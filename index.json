@@ -20,13 +20,30 @@
       "impactReserve": "815",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-404-b46c8c880999-f9cd28ab5aec",
+        "status": "provisional",
+        "budget": 815,
+        "band_points": 271,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-284-751b173f1fc2-d52d55797f98",
+            "points": "542",
+            "reason_excerpt": "The bounded dependency excerpt supplies a composable 1,792-AND-gate last-two-round construction. The downstream proof applies that construction to its 35,200-gate first-22-round program, obtaining the exact 36,992-gate bound. Routine round infrastructure alone would instead give 37,056 gates, so the reused construction contributes a concrete 64-gate improvement rather than merely a citation or import. This is substantive reuse beyond routine infrastructure. The downstream EthLib, padding, and explicit Boolean-circuit bridges remain separate contributions; no duplicate credit is assigned for th",
+            "reason_hash": "1015382073ffa120f7c515dd86a7d22791d819a0e35eeb39c3590326f3141cb7"
+          }
+        ],
+        "reason": "Allocate two bands, totaling 542 points, from the existing 815-point reserve. Return the remaining 273 points to the downstream contributor; the upfront payout and fixed total budget remain unchanged. The demonstrated mathematical reuse supports this allocation without relying on identity arrangements, circular attribution, artificial splitting, or recursive propagation."
+      },
       "dependencies": [
         "pr-284-751b173f1fc2-d52d55797f98"
       ],
       "report": "reports/pr-404-b46c8c880999-f9cd28ab5aec.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48160729139",
-      "updatedAt": "2026-12-08T21:21:47.999Z",
+      "updatedAt": "2026-12-08T21:21:57.157Z",
       "commentId": 7531169727,
       "needsResume": true
     },
