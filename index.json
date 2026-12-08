@@ -15,6 +15,23 @@
       "title": "leanVM's experimental Keccak GKR skip kernel: extend_group and mixed_points fill all 65 mixed points of {0,1,inf}^4",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "450",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "450",
+        "problem": "keccak-proving",
+        "returned_points": "30",
+        "total_award_budgets": "61800",
+        "total_awarded": "61145",
+        "total_impact_points": "2590",
+        "total_initial_points": "58555",
+        "total_note_points": "10575",
+        "total_reserved_points": "655",
+        "total_returned_points": "7000",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-332-c885ede0f7f0-9b72c989ca31.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47988895225",
-      "updatedAt": "2026-12-08T09:41:31.004Z",
+      "updatedAt": "2026-12-08T09:41:36.901Z",
       "commentId": 7512226173,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-205-5ffd53942a30-c8836c9aeef8",
