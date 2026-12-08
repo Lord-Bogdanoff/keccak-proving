@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Formal partition envelope: the 64-bit 512-block capacity is 2*N_single - 512",
-      "status": "registration-pending",
+      "status": "rejected",
+      "reason": "statement or artifact already reserved credited or historical",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-347-41d62acc9552-5e0215dfb300.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47984385565",
-      "updatedAt": "2026-12-08T07:09:28.703Z",
+      "updatedAt": "2026-12-08T07:09:32.647Z",
       "commentId": 7505453579,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-353-f72510c9e801-51df30a808a6",
