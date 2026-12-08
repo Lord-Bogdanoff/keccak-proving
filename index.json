@@ -15,6 +15,23 @@
       "title": "leanVM's vector F128 multiplies: NEON's schoolbook and x86's Karatsuba with its G_SPILL table return the scalar product for every input",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "139",
+        "initial_points": "6409",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "6548",
+        "problem": "keccak-proving",
+        "returned_points": "969",
+        "total_award_budgets": "59625",
+        "total_awarded": "59130",
+        "total_impact_points": "2590",
+        "total_initial_points": "56540",
+        "total_note_points": "10575",
+        "total_reserved_points": "495",
+        "total_returned_points": "6725",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-285-663d8f777692-b225cd165e23.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47978161685",
-      "updatedAt": "2026-12-08T05:03:21.938Z",
+      "updatedAt": "2026-12-08T05:03:27.440Z",
       "commentId": 7506313859,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-347-41d62acc9552-d081cb933579",
