@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "24-round Keccak-f[1600] Annex C GKR completeness and adaptive soundness",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -23,7 +23,7 @@
       ],
       "report": "reports/pr-364-2eb36f1d197f-3d1899742721.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48051908411",
-      "updatedAt": "2026-12-08T12:35:34.105Z",
+      "updatedAt": "2026-12-08T12:35:42.721Z",
       "commentId": 7507734529,
       "needsResume": true
     },
