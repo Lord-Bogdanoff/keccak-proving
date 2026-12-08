@@ -13,15 +13,16 @@
       "evidenceKind": "research-note",
       "verification": "not-formal",
       "title": "The 64-bit partition envelope: 512-block splitting doubles the admissible batch",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "at most one credited research note per GitHub account; submit a formal kernel-checked proof",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-293-a11705b52ceb-20d77e174e34.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47964178462",
-      "updatedAt": "2026-12-08T01:40:11.278Z",
+      "updatedAt": "2026-12-08T01:40:15.426Z",
       "commentId": 7502170843,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-341-a53f0b94faf3-0e774826c753",
