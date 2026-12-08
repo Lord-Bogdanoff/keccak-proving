@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Exact memory-time optimality and binomial checkpointing frontier for reverse-pass 24-round Keccak-f[1600] GKR witness generation",
       "status": "credited",
-      "points": "320",
+      "points": "374",
       "walletTotalPoints": {
         "impact_points": "0",
         "initial_points": "600",
@@ -35,15 +35,15 @@
       "awardBudget": "400",
       "initialPaid": "320",
       "impactReserve": "80",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "54",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-326-be80fb31e16c-65a1ccf23820",
-        "status": "provisional",
+        "status": "settled",
         "budget": 80,
         "band_points": 26,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "26",
+        "returned_points": "54",
         "allocations": [
           {
             "band": 1,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-326-be80fb31e16c-65a1ccf23820.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47944880624",
-      "updatedAt": "2026-12-08T00:03:19.802Z",
+      "updatedAt": "2026-12-08T00:03:26.476Z",
       "commentId": 7499049370,
       "needsResume": true
     },
