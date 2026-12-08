@@ -15,6 +15,23 @@
       "title": "Settle the eleven-channel packing width: d*(11) = 16 for linear decoders",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "225",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "225",
+        "problem": "keccak-proving",
+        "returned_points": "45",
+        "total_award_budgets": "61950",
+        "total_awarded": "61360",
+        "total_impact_points": "2632",
+        "total_initial_points": "58728",
+        "total_note_points": "10575",
+        "total_reserved_points": "590",
+        "total_returned_points": "7053",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [
         "pr-37-0b738e5c0371-1a95213f1c9f",
@@ -23,9 +40,9 @@
       ],
       "report": "reports/pr-354-703ae685b41f-6755c8bfaf78.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47991946176",
-      "updatedAt": "2026-12-08T10:07:24.125Z",
+      "updatedAt": "2026-12-08T10:07:31.045Z",
       "commentId": 7506688149,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-349-f9e92281f655-49e72efe2b85",
