@@ -15,6 +15,23 @@
       "title": "Adaptive OOD stack multiplicity for the pinned leanVM verifier",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "1756",
+        "initial_points": "14029",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "15785",
+        "problem": "keccak-proving",
+        "returned_points": "1849",
+        "total_award_budgets": "58000",
+        "total_awarded": "57600",
+        "total_impact_points": "2590",
+        "total_initial_points": "55010",
+        "total_note_points": "10575",
+        "total_reserved_points": "400",
+        "total_returned_points": "6495",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-331-3132e0b192d4-ee5ece533e57.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47955219317",
-      "updatedAt": "2026-12-08T00:53:48.823Z",
+      "updatedAt": "2026-12-08T00:53:54.371Z",
       "commentId": 7500871716,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-332-c885ede0f7f0-922409e804b6",
