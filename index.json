@@ -20,11 +20,20 @@
       "impactReserve": "65",
       "reserveReturned": "65",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-302-06292b85e687-4af7dcb27859",
+        "status": "settled",
+        "budget": 65,
+        "band_points": 21,
+        "paid_points": "0",
+        "returned_points": "65",
+        "allocations": [],
+        "reason": "No verified direct dependency; the unused reserve returns to the result's contributor."
+      },
       "dependencies": [],
       "report": "reports/pr-302-06292b85e687-4af7dcb27859.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47987614764",
-      "updatedAt": "2026-12-08T09:06:33.709Z",
+      "updatedAt": "2026-12-08T09:06:41.720Z",
       "commentId": 7511042796,
       "needsResume": true
     },
