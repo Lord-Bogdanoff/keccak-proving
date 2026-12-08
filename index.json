@@ -20,14 +20,38 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-357-f1bc904a74a5-d9b02655420d",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-49-d9596e6f68b4-94676f5ceb8d",
+            "points": "62",
+            "reason_excerpt": "The proof of TrackedApolar.result calls WidthLadder.rate, the 5k ≤ 3d+8 theorem, in short_window. Every short window left after the projective-place descent is closed with this bound, through the (3d+8)/5 term in ceiling and shortFee, and those terms feed the explicit intercepts I(s). The final numerical bounds (449, 913, 1852, 7546 and 22333) depend on it. It is a real structural input to the new theorem. It is not a citation-only import, and the descent argument does not replace it. It is still an earlier width theorem applied as a black box, so the use is substantive but not unusually stron",
+            "reason_hash": "df5bff5fa4b83bbad69bc36adb667639270dcab525c38290fed9cc3fdabbdf93"
+          },
+          {
+            "band": 1,
+            "id": "pr-8-9340210b8d2c-c3cfae96e01c",
+            "points": "31",
+            "reason_excerpt": "PerfectWidth.result is used in short_window to exclude equal width above three channels, which feeds the max 3 (d-1) branch of ceiling. This tightens the small-window intercepts and the 256-channel bound. The use is real and verified in the proof body, but it only sharpens a small terminal case. A weaker cap would leave most of the argument intact, so this is useful but replaceable infrastructure.",
+            "reason_hash": "6b8f3d7d40014bd53b940e7d8a71725935807ecafe4f5e210dd59de2bd956b13"
+          }
+        ],
+        "reason": "Both eligible dependencies are used in the proof body of the downstream theorem. pr-49 is a load-bearing short-window rate input, so it receives band 2. pr-8 is a narrower terminal-case sharpening, so it receives band 1. The three-band total is used and no more. The core new contribution (valuation tracking at odd places and infinity, the charge accounting and the elimination step) is the downstream author's own work. No credit is given for artificial splitting, circular attribution or identity effects, and self reuse and cross-identity reuse are treated identically."
+      },
       "dependencies": [
         "pr-49-d9596e6f68b4-94676f5ceb8d",
         "pr-8-9340210b8d2c-c3cfae96e01c"
       ],
       "report": "reports/pr-357-f1bc904a74a5-d9b02655420d.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47992983740",
-      "updatedAt": "2026-12-08T10:41:48.549Z",
+      "updatedAt": "2026-12-08T10:41:56.087Z",
       "commentId": 7506835161,
       "needsResume": true
     },
