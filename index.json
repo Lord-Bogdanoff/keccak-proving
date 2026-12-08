@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Odd projective places bound the width of unrestricted binary polynomial packing",
       "status": "credited",
-      "points": "380",
+      "points": "382",
       "walletTotalPoints": {
         "impact_points": "80",
         "initial_points": "1800",
@@ -35,15 +35,15 @@
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "2",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-357-f1bc904a74a5-d9b02655420d",
-        "status": "provisional",
+        "status": "settled",
         "budget": 95,
         "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "93",
+        "returned_points": "2",
         "allocations": [
           {
             "band": 2,
@@ -68,7 +68,7 @@
       ],
       "report": "reports/pr-357-f1bc904a74a5-d9b02655420d.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47993629626",
-      "updatedAt": "2026-12-08T10:57:42.943Z",
+      "updatedAt": "2026-12-08T10:57:52.178Z",
       "commentId": 7506835161,
       "needsResume": true
     },
