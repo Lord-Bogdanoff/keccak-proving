@@ -15,6 +15,23 @@
       "title": "General multi-output affine-subspace gate-elimination lower bound for XOR-AND circuits over GF(2)",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "375",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "375",
+        "problem": "keccak-proving",
+        "returned_points": "75",
+        "total_award_budgets": "63825",
+        "total_awarded": "63235",
+        "total_impact_points": "2818",
+        "total_initial_points": "60417",
+        "total_note_points": "10575",
+        "total_reserved_points": "590",
+        "total_returned_points": "7242",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-384-eebff0490d9e-1f1209ddcc71.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48103620086",
-      "updatedAt": "2026-12-08T16:29:59.668Z",
+      "updatedAt": "2026-12-08T16:30:07.062Z",
       "commentId": 7522753056,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-393-4a12cee98c1f-c4fa1f9a2aca",
