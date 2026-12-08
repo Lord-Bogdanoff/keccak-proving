@@ -13,13 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Odd projective places bound the width of unrestricted binary polynomial packing",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-49-d9596e6f68b4-94676f5ceb8d",
+        "pr-8-9340210b8d2c-c3cfae96e01c"
+      ],
       "report": "reports/pr-357-f1bc904a74a5-d9b02655420d.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47992983740",
-      "updatedAt": "2026-12-08T10:32:09.626Z",
+      "updatedAt": "2026-12-08T10:32:15.749Z",
       "commentId": 7506835161,
       "needsResume": true
     },
