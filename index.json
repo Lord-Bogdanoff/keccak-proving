@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM's Keccak GKR proof, the committed outputs: output_words' scalar is the first claim's committed part, the claim is committed + last, spare slots unread",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-214-c233dccd9639-fd4793113fdc.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47986821622",
-      "updatedAt": "2026-12-08T08:14:15.781Z",
+      "updatedAt": "2026-12-08T08:14:22.314Z",
       "commentId": 7510166447,
       "needsResume": true
     },
