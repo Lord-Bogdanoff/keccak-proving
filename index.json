@@ -15,6 +15,23 @@
       "title": "leanVM's GF(2)-linear byte and field maps: the portable, NEON and GFNI tables of ByteMap and Linear16 compute the map for every input",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "139",
+        "initial_points": "6634",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "6773",
+        "problem": "keccak-proving",
+        "returned_points": "1014",
+        "total_award_budgets": "59850",
+        "total_awarded": "59355",
+        "total_impact_points": "2590",
+        "total_initial_points": "56765",
+        "total_note_points": "10575",
+        "total_reserved_points": "495",
+        "total_returned_points": "6770",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-279-aa26094264af-9e5cf8d54ea7.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47979659941",
-      "updatedAt": "2026-12-08T05:24:03.854Z",
+      "updatedAt": "2026-12-08T05:24:09.700Z",
       "commentId": 7506576499,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-347-41d62acc9552-c34e56de9647",
