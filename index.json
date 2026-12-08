@@ -15,6 +15,23 @@
       "title": "leanVM's x86 transposes: the AVX2 and AVX-512 unpack network and the GFNI bit transpose are the portable transposes for every input",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "139",
+        "initial_points": "6784",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "6923",
+        "problem": "keccak-proving",
+        "returned_points": "1044",
+        "total_award_budgets": "60150",
+        "total_awarded": "59655",
+        "total_impact_points": "2590",
+        "total_initial_points": "57065",
+        "total_note_points": "10575",
+        "total_reserved_points": "495",
+        "total_returned_points": "6830",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-281-454e6ae5b080-d1cad0876652.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47980739058",
-      "updatedAt": "2026-12-08T05:44:59.047Z",
+      "updatedAt": "2026-12-08T05:45:05.660Z",
       "commentId": 7506969113,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-350-6b0c3136fc4b-38cb348c685a",
