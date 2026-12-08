@@ -15,6 +15,23 @@
       "title": "Exact fixed-point subspace of Keccak-f[1600] theta on the full 1600-bit state",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "keccak-proving",
+        "returned_points": "30",
+        "total_award_budgets": "60000",
+        "total_awarded": "59505",
+        "total_impact_points": "2590",
+        "total_initial_points": "56915",
+        "total_note_points": "10575",
+        "total_reserved_points": "495",
+        "total_returned_points": "6800",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-350-6b0c3136fc4b-38cb348c685a.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47980739058",
-      "updatedAt": "2026-12-08T05:35:32.404Z",
+      "updatedAt": "2026-12-08T05:35:39.934Z",
       "commentId": 7505015614,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-347-41d62acc9552-edfb22383a8d",
