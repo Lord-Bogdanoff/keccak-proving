@@ -15,6 +15,23 @@
       "title": "Four exact (8,12) silent exclusions: the vacuous degree-12 cases, decided by hand",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "63600",
+        "total_awarded": "63010",
+        "total_impact_points": "2818",
+        "total_initial_points": "60192",
+        "total_note_points": "10575",
+        "total_reserved_points": "590",
+        "total_returned_points": "7197",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [
         "pr-157-3172810bfbb0-4567e9b229ac",
@@ -28,9 +45,9 @@
       ],
       "report": "reports/pr-393-4a12cee98c1f-c4fa1f9a2aca.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48092574638",
-      "updatedAt": "2026-12-08T15:31:09.682Z",
+      "updatedAt": "2026-12-08T15:31:16.917Z",
       "commentId": 7521600717,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-383-af957ce5d5ba-9743fb617e9b",
