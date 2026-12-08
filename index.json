@@ -20,13 +20,30 @@
       "impactReserve": "945",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-406-cbded1a4bc4e-7ffef4fa65bc",
+        "status": "provisional",
+        "budget": 945,
+        "band_points": 315,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-129-56371adc8fd2-6d695864dc4c",
+            "points": "315",
+            "reason_excerpt": "The downstream proof body calls Packing37.width_law.1 for the k <= 39 case in wBd, as confirmed by verified_dependencies with proof_body_use true. This is a meaningful, non-citation-only reuse of an earlier formal width law to supply the base case of the 7k <= 4d + 23 induction. It is useful known infrastructure rather than the core new 107 lower-bound argument, so it warrants modest impact credit but not a higher band.",
+            "reason_hash": "77012a27ef58084be94e2048683198901539e0404f8bd31965c473d18c4cac3b"
+          }
+        ],
+        "reason": "One eligible dependency has verified proof-body use: pr-129 supplies Packing37.width_law.1 used in the downstream base case for k <= 39. The use is substantive enough to avoid citation-only treatment, but it is known infrastructure supporting the downstream result rather than unusually strong or central discovery credit."
+      },
       "dependencies": [
         "pr-129-56371adc8fd2-6d695864dc4c"
       ],
       "report": "reports/pr-406-cbded1a4bc4e-7ffef4fa65bc.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48176270261",
-      "updatedAt": "2026-12-08T23:06:33.652Z",
+      "updatedAt": "2026-12-08T23:06:41.450Z",
       "commentId": 7533217773,
       "needsResume": true
     },
