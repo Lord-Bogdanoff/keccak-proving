@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exactly two pinned leanVM Keccak packing channels admit a linear decoder over KoalaBear",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-273-c45483b3c4b4-d7b87b5e047d"
+      ],
       "report": "reports/pr-399-0adc6044a363-c40de84e6ed1.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48110400526",
-      "updatedAt": "2026-12-08T17:00:44.006Z",
+      "updatedAt": "2026-12-08T17:00:49.887Z",
       "commentId": 7524053216,
       "needsResume": true
     },
