@@ -15,6 +15,23 @@
       "title": "Twelve native Keccak layer grinds bound a fixed-tape padded-digest check",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "1798",
+        "initial_points": "14329",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "16127",
+        "problem": "keccak-proving",
+        "returned_points": "1909",
+        "total_award_budgets": "62575",
+        "total_awarded": "61890",
+        "total_impact_points": "2632",
+        "total_initial_points": "59258",
+        "total_note_points": "10575",
+        "total_reserved_points": "685",
+        "total_returned_points": "7083",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-360-af10a5e8b520-87e11fa1b338.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47993629626",
-      "updatedAt": "2026-12-08T10:55:43.125Z",
+      "updatedAt": "2026-12-08T10:55:49.525Z",
       "commentId": 7506929532,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-357-f1bc904a74a5-d9b02655420d",
