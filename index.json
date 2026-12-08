@@ -15,6 +15,23 @@
       "title": "leanVM's challenge-field exponentiation: square-and-multiply computes a^n in K[y]/(y^2 + x y + 1)",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "3075",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "3075",
+        "problem": "keccak-proving",
+        "returned_points": "555",
+        "total_award_budgets": "58475",
+        "total_awarded": "58075",
+        "total_impact_points": "2590",
+        "total_initial_points": "55485",
+        "total_note_points": "10575",
+        "total_reserved_points": "400",
+        "total_returned_points": "6590",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-341-c68af3b075a9-597e1b044d18.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47964543983",
-      "updatedAt": "2026-12-08T03:12:26.011Z",
+      "updatedAt": "2026-12-08T03:12:32.496Z",
       "commentId": 7502342938,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-340-f8ba04584dbf-5719b403132b",
