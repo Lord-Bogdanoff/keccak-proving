@@ -15,6 +15,23 @@
       "title": "At least 21 products for the ten penultimate Keccak chi slice outputs",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "225",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "225",
+        "problem": "keccak-proving",
+        "returned_points": "45",
+        "total_award_budgets": "69025",
+        "total_awarded": "68435",
+        "total_impact_points": "3391",
+        "total_initial_points": "65044",
+        "total_note_points": "10575",
+        "total_reserved_points": "590",
+        "total_returned_points": "8469",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-403-ec3886e34496-b2a89273c74d.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48166151025",
-      "updatedAt": "2026-12-08T21:49:21.534Z",
+      "updatedAt": "2026-12-08T21:49:29.645Z",
       "commentId": 7531887246,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-343-34432c9ed47e-5b398715def8",
