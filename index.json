@@ -13,13 +13,17 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Prove the exact coefficient width of 52 for 32 binary polynomial product channels",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-343-34432c9ed47e-5b398715def8",
+        "pr-93-892cb0a1f09e-e5349db7dc6b",
+        "pr-34-d5012d393e53-f3a8c1925953"
+      ],
       "report": "reports/pr-355-c59bf05799fe-507ca8fdd91b.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47987572577",
-      "updatedAt": "2026-12-08T08:38:35.858Z",
+      "updatedAt": "2026-12-08T08:38:41.260Z",
       "commentId": 7506037790,
       "needsResume": true
     },
