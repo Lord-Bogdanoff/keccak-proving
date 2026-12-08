@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "24-round Keccak-f[1600] Annex C GKR completeness and adaptive soundness",
       "status": "credited",
-      "points": "380",
+      "points": "382",
       "walletTotalPoints": {
         "impact_points": "0",
         "initial_points": "380",
@@ -35,15 +35,15 @@
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "2",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-364-2eb36f1d197f-3d1899742721",
-        "status": "provisional",
+        "status": "settled",
         "budget": 95,
         "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "93",
+        "returned_points": "2",
         "allocations": [
           {
             "band": 1,
@@ -76,7 +76,7 @@
       ],
       "report": "reports/pr-364-2eb36f1d197f-3d1899742721.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48065655422",
-      "updatedAt": "2026-12-08T13:19:00.426Z",
+      "updatedAt": "2026-12-08T13:19:07.373Z",
       "commentId": 7507734529,
       "needsResume": true
     },
