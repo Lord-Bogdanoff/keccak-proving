@@ -15,15 +15,32 @@
       "title": "leanVM's Keccak GKR proof, its round schedule: for every depth the committed segments compute FIPS 202 Keccak-f and the layers check all 24 rounds once",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "139",
+        "initial_points": "7009",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "7148",
+        "problem": "keccak-proving",
+        "returned_points": "1089",
+        "total_award_budgets": "60850",
+        "total_awarded": "60260",
+        "total_impact_points": "2590",
+        "total_initial_points": "57670",
+        "total_note_points": "10575",
+        "total_reserved_points": "590",
+        "total_returned_points": "6875",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [
         "pr-10-aa398be78c2d-f6c115ff234a"
       ],
       "report": "reports/pr-216-ac12baba8493-e9b2c379143f.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47987614764",
-      "updatedAt": "2026-12-08T08:57:15.697Z",
+      "updatedAt": "2026-12-08T08:57:22.834Z",
       "commentId": 7510631025,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-355-c59bf05799fe-507ca8fdd91b",
