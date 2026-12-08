@@ -1,6 +1,29 @@
 {
   "entries": [
     {
+      "id": "pr-364-2eb36f1d197f-3d1899742721",
+      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
+      "chainId": 61999,
+      "repository": "MuncleUscles/keccak-proving",
+      "pr": 364,
+      "head": "2eb36f1d197f78119e3dfa8155a49a9f6121fac5",
+      "wallet": "0xb922EF713Eb02f449765Ef7fAc969AF8bB9E32F4",
+      "policy": "4ee7428143908dea73eb8fbe1ecf76c561eaddab976402d6e026b19af50fd42e",
+      "protocolCommit": "0eaa55ef6a9763a762c6997af95dd5997a31b8ca",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "24-round Keccak-f[1600] Annex C GKR completeness and adaptive soundness",
+      "status": "verifying",
+      "points": "0",
+      "impact": null,
+      "dependencies": [],
+      "report": "reports/pr-364-2eb36f1d197f-3d1899742721.json",
+      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48051908411",
+      "updatedAt": "2026-12-08T12:32:56.415Z",
+      "commentId": 7507734529,
+      "needsResume": true
+    },
+    {
       "id": "pr-381-2f61b9aa4258-3026158b3228",
       "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
       "chainId": 61999,
@@ -367,27 +390,6 @@
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48008655082",
       "updatedAt": "2026-12-08T11:46:13.211Z",
       "commentId": 7509226447,
-      "needsResume": true
-    },
-    {
-      "id": "pr-364-2eb36f1d197f-3d1899742721",
-      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
-      "chainId": 61999,
-      "repository": "MuncleUscles/keccak-proving",
-      "pr": 364,
-      "head": "2eb36f1d197f78119e3dfa8155a49a9f6121fac5",
-      "wallet": "0xb922EF713Eb02f449765Ef7fAc969AF8bB9E32F4",
-      "policy": "4ee7428143908dea73eb8fbe1ecf76c561eaddab976402d6e026b19af50fd42e",
-      "protocolCommit": "0eaa55ef6a9763a762c6997af95dd5997a31b8ca",
-      "title": "Submission PR #364",
-      "status": "verifying",
-      "points": "0",
-      "impact": null,
-      "dependencies": [],
-      "report": "reports/pr-364-2eb36f1d197f-3d1899742721.json",
-      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47999059546",
-      "updatedAt": "2026-12-08T11:39:09.166Z",
-      "commentId": 7507734529,
       "needsResume": true
     },
     {
