@@ -15,6 +15,23 @@
       "title": "Bound injective binary field projections in mixed product packings",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "184",
+        "initial_points": "5229",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "5413",
+        "problem": "keccak-proving",
+        "returned_points": "389",
+        "total_award_budgets": "62800",
+        "total_awarded": "62210",
+        "total_impact_points": "2725",
+        "total_initial_points": "59485",
+        "total_note_points": "10575",
+        "total_reserved_points": "590",
+        "total_returned_points": "7130",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-361-1a0e5efcb0cd-24fb6d3f608e.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47995126623",
-      "updatedAt": "2026-12-08T11:20:00.380Z",
+      "updatedAt": "2026-12-08T11:20:06.327Z",
       "commentId": 7507146938,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-357-f1bc904a74a5-d9b02655420d",
