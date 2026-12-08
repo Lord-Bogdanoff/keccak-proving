@@ -1,6 +1,86 @@
 {
   "entries": [
     {
+      "id": "pr-364-2eb36f1d197f-3d1899742721",
+      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
+      "chainId": 61999,
+      "repository": "MuncleUscles/keccak-proving",
+      "pr": 364,
+      "head": "2eb36f1d197f78119e3dfa8155a49a9f6121fac5",
+      "wallet": "0xb922EF713Eb02f449765Ef7fAc969AF8bB9E32F4",
+      "policy": "e91e2e18f8c383b68acef3850d6e77482b0085a2b45da36813c2442b2fca1070",
+      "protocolCommit": "0eaa55ef6a9763a762c6997af95dd5997a31b8ca",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "24-round Keccak-f[1600] Annex C GKR completeness and adaptive soundness",
+      "status": "credited",
+      "points": "380",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "380",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "380",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "63600",
+        "total_awarded": "62915",
+        "total_impact_points": "2725",
+        "total_initial_points": "60190",
+        "total_note_points": "10575",
+        "total_reserved_points": "685",
+        "total_returned_points": "7195",
+        "transferable": false
+      },
+      "awardBudget": "475",
+      "initialPaid": "380",
+      "impactReserve": "95",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-364-2eb36f1d197f-3d1899742721",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-146-b97df8b7ef9c-385e5250fb46",
+            "points": "31",
+            "reason_excerpt": "Substantive reuse of the modeled sumcheck bridge: one_layer invokes layer_rbr, whose reductions feed the 3(m+11) sumcheck and 2-point beta terms in sl_cnt. Completeness also uses roundPoly_deg, roundPoly_sum, roundPoly_eval and opened_eq. This saves reconstruction of protocol-specific infrastructure, but implements known reductions rather than demonstrating discovery-level impact.",
+            "reason_hash": "a6b61ed7e6a9597e39f3e085dc907622d8f6bb5e8c8b8f59cf15757989e6286b"
+          },
+          {
+            "band": 1,
+            "id": "pr-142-06dad4831ab2-d06efdbd1c63",
+            "points": "31",
+            "reason_excerpt": "The downstream proof invokes tau_step to obtain the 2D exceptional-tau bound used in sl_cnt. Its honest-prover construction separately uses deg_sent, honest_pass and eval_sent to establish acceptance. These are concrete soundness and completeness inputs, not merely imports. Credit is modest infrastructure impact and does not duplicate the beta reduction credited through pr-146.",
+            "reason_hash": "61aa6bc195083470aec1643913c91a046db5091fdee283f63a748ee1af3b0b4a"
+          },
+          {
+            "band": 1,
+            "id": "pr-138-d84b4a30ace4-15c9af301952",
+            "points": "31",
+            "reason_excerpt": "one_layer invokes gkr_layer for the honest layer equations and transport of opened values into the next Claim. The downstream er_rev proof uses rnd_spec to connect the composed round map to the concrete Keccak permutation. This supplies mathematical semantics essential to the stated result, while remaining replaceable formal infrastructure for an existing protocol.",
+            "reason_hash": "c16e78d063208bc24eaf5fcbe25d9d31b2fa83de09ba786cd5e4923a09219a8e"
+          }
+        ],
+        "reason": "Award three bands total, paying 93 points from the existing 95-point reserve; the remaining 2 points return to the downstream contributor. The upfront payout is unchanged. The bounded dependency excerpts and explicit downstream proof applications support distinct reuse of layer semantics, tau checking, and the sumcheck bridge. Their sequential relationship is not itself artificial splitting or circular attribution; overlapping beta functionality is counted only once. The evidence supports useful known infrastructure, not higher-band discovery or unusually strong impact. No recursive attributio"
+      },
+      "dependencies": [
+        "pr-146-b97df8b7ef9c-385e5250fb46",
+        "pr-142-06dad4831ab2-d06efdbd1c63",
+        "pr-138-d84b4a30ace4-15c9af301952"
+      ],
+      "report": "reports/pr-364-2eb36f1d197f-3d1899742721.json",
+      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48065655422",
+      "updatedAt": "2026-12-08T13:08:09.018Z",
+      "commentId": 7507734529,
+      "needsResume": true
+    },
+    {
       "id": "pr-343-34432c9ed47e-5b398715def8",
       "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
       "chainId": 61999,
@@ -112,86 +192,6 @@
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48052452837",
       "updatedAt": "2026-12-08T12:48:42.387Z",
       "commentId": 7515806762,
-      "needsResume": true
-    },
-    {
-      "id": "pr-364-2eb36f1d197f-3d1899742721",
-      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
-      "chainId": 61999,
-      "repository": "MuncleUscles/keccak-proving",
-      "pr": 364,
-      "head": "2eb36f1d197f78119e3dfa8155a49a9f6121fac5",
-      "wallet": "0xb922EF713Eb02f449765Ef7fAc969AF8bB9E32F4",
-      "policy": "4ee7428143908dea73eb8fbe1ecf76c561eaddab976402d6e026b19af50fd42e",
-      "protocolCommit": "0eaa55ef6a9763a762c6997af95dd5997a31b8ca",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "24-round Keccak-f[1600] Annex C GKR completeness and adaptive soundness",
-      "status": "credited",
-      "points": "380",
-      "walletTotalPoints": {
-        "impact_points": "0",
-        "initial_points": "380",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "380",
-        "problem": "keccak-proving",
-        "returned_points": "0",
-        "total_award_budgets": "63600",
-        "total_awarded": "62915",
-        "total_impact_points": "2725",
-        "total_initial_points": "60190",
-        "total_note_points": "10575",
-        "total_reserved_points": "685",
-        "total_returned_points": "7195",
-        "transferable": false
-      },
-      "awardBudget": "475",
-      "initialPaid": "380",
-      "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-364-2eb36f1d197f-3d1899742721",
-        "status": "provisional",
-        "budget": 95,
-        "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 1,
-            "id": "pr-146-b97df8b7ef9c-385e5250fb46",
-            "points": "31",
-            "reason_excerpt": "Substantive reuse of the modeled sumcheck bridge: one_layer invokes layer_rbr, whose reductions feed the 3(m+11) sumcheck and 2-point beta terms in sl_cnt. Completeness also uses roundPoly_deg, roundPoly_sum, roundPoly_eval and opened_eq. This saves reconstruction of protocol-specific infrastructure, but implements known reductions rather than demonstrating discovery-level impact.",
-            "reason_hash": "a6b61ed7e6a9597e39f3e085dc907622d8f6bb5e8c8b8f59cf15757989e6286b"
-          },
-          {
-            "band": 1,
-            "id": "pr-142-06dad4831ab2-d06efdbd1c63",
-            "points": "31",
-            "reason_excerpt": "The downstream proof invokes tau_step to obtain the 2D exceptional-tau bound used in sl_cnt. Its honest-prover construction separately uses deg_sent, honest_pass and eval_sent to establish acceptance. These are concrete soundness and completeness inputs, not merely imports. Credit is modest infrastructure impact and does not duplicate the beta reduction credited through pr-146.",
-            "reason_hash": "61aa6bc195083470aec1643913c91a046db5091fdee283f63a748ee1af3b0b4a"
-          },
-          {
-            "band": 1,
-            "id": "pr-138-d84b4a30ace4-15c9af301952",
-            "points": "31",
-            "reason_excerpt": "one_layer invokes gkr_layer for the honest layer equations and transport of opened values into the next Claim. The downstream er_rev proof uses rnd_spec to connect the composed round map to the concrete Keccak permutation. This supplies mathematical semantics essential to the stated result, while remaining replaceable formal infrastructure for an existing protocol.",
-            "reason_hash": "c16e78d063208bc24eaf5fcbe25d9d31b2fa83de09ba786cd5e4923a09219a8e"
-          }
-        ],
-        "reason": "Award three bands total, paying 93 points from the existing 95-point reserve; the remaining 2 points return to the downstream contributor. The upfront payout is unchanged. The bounded dependency excerpts and explicit downstream proof applications support distinct reuse of layer semantics, tau checking, and the sumcheck bridge. Their sequential relationship is not itself artificial splitting or circular attribution; overlapping beta functionality is counted only once. The evidence supports useful known infrastructure, not higher-band discovery or unusually strong impact. No recursive attributio"
-      },
-      "dependencies": [
-        "pr-146-b97df8b7ef9c-385e5250fb46",
-        "pr-142-06dad4831ab2-d06efdbd1c63",
-        "pr-138-d84b4a30ace4-15c9af301952"
-      ],
-      "report": "reports/pr-364-2eb36f1d197f-3d1899742721.json",
-      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48051908411",
-      "updatedAt": "2026-12-08T12:43:20.748Z",
-      "commentId": 7507734529,
       "needsResume": true
     },
     {
