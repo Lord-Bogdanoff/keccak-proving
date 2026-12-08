@@ -15,6 +15,23 @@
       "title": "leanVM's mixed F128 by F64 dot products reduce once: multilinear::dot and the constraint dot are the sums of the scalar mul_base products",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "139",
+        "initial_points": "6259",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "6398",
+        "problem": "keccak-proving",
+        "returned_points": "939",
+        "total_award_budgets": "59475",
+        "total_awarded": "58980",
+        "total_impact_points": "2590",
+        "total_initial_points": "56390",
+        "total_note_points": "10575",
+        "total_reserved_points": "495",
+        "total_returned_points": "6695",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-300-7d0d5bb4a03f-9307103d7b24.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47969662930",
-      "updatedAt": "2026-12-08T04:28:00.726Z",
+      "updatedAt": "2026-12-08T04:28:06.822Z",
       "commentId": 7505614616,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-345-ee59d9141e7a-df96be704807",
