@@ -15,6 +15,23 @@
       "title": "leanVM's Keccak GKR layer, grind_sample's rule for s: outside the 2^64 subfield, s has a power basis and determines the product polynomial",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "139",
+        "initial_points": "7159",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "7298",
+        "problem": "keccak-proving",
+        "returned_points": "1119",
+        "total_award_budgets": "61325",
+        "total_awarded": "60735",
+        "total_impact_points": "2590",
+        "total_initial_points": "58145",
+        "total_note_points": "10575",
+        "total_reserved_points": "590",
+        "total_returned_points": "6970",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-209-0ee2e3d66cae-5be3183f969e.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47987614764",
-      "updatedAt": "2026-12-08T09:16:02.485Z",
+      "updatedAt": "2026-12-08T09:16:08.606Z",
       "commentId": 7511648572,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-302-06292b85e687-4af7dcb27859",
