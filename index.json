@@ -15,6 +15,23 @@
       "title": "A capacity-fiber count for adaptive bus inputs at the Annex C opening",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "1798",
+        "initial_points": "14179",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "15977",
+        "problem": "keccak-proving",
+        "returned_points": "1879",
+        "total_award_budgets": "61950",
+        "total_awarded": "61360",
+        "total_impact_points": "2632",
+        "total_initial_points": "58728",
+        "total_note_points": "10575",
+        "total_reserved_points": "590",
+        "total_returned_points": "7053",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-349-f9e92281f655-49e72efe2b85.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47988895225",
-      "updatedAt": "2026-12-08T09:53:16.030Z",
+      "updatedAt": "2026-12-08T09:53:21.770Z",
       "commentId": 7503421561,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-356-bbbfc228f0dd-da2848f8b135",
