@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-399-0adc6044a363-c40de84e6ed1",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-273-c45483b3c4b4-d7b87b5e047d",
+            "points": "31",
+            "reason_excerpt": "The downstream proof substantively reuses the pinned binary packing correctness artifact: basis_exact uses LeanVmRmfe.result.1 to justify the 24-bit basis bounds, and wire_classification uses result.2.2.1 to rewrite the binary parity decoder as componentwise AND in both directions. This establishes the actual wire-level reference semantics, rather than merely citing or importing the earlier work. However, the reused material certifies existing leanVM tables and binary packing correctness; it is replaceable known infrastructure, not the source of the new odd-characteristic obstruction certifica",
+            "reason_hash": "f8295bcd683dff1178c9cd9409a8e182f335cba018a81748314bc32db9ea7eca"
+          }
+        ],
+        "reason": "Award one band, totaling 31 points from the existing 95-point attribution reserve. The new fourteen-channel obstruction and endpoint classification remain downstream contributions. The evidence supports meaningful reuse but not unusually strong impact or a higher award. No artificial splitting, circular attribution, or duplicate allocation is demonstrated. The remaining 64 reserve points return to the downstream contributor; the upfront payout is unchanged, with no additional issuance or recursive propagation."
+      },
       "dependencies": [
         "pr-273-c45483b3c4b4-d7b87b5e047d"
       ],
       "report": "reports/pr-399-0adc6044a363-c40de84e6ed1.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48110400526",
-      "updatedAt": "2026-12-08T17:09:20.336Z",
+      "updatedAt": "2026-12-08T17:09:26.787Z",
       "commentId": 7524053216,
       "needsResume": true
     },
