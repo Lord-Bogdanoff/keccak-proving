@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Two-block pad10*1 EthLib keccak256 (200 B, 48 rounds) has an explicit XOR-AND circuit with at most 75,392 AND gates",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-409-84d9aa0f11df-c402931fc174.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48194787567",
-      "updatedAt": "2026-12-09T00:30:24.535Z",
+      "updatedAt": "2026-12-09T00:30:31.360Z",
       "commentId": 7535671506,
       "needsResume": true
     },
