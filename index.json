@@ -15,6 +15,23 @@
       "title": "Two-block pad10*1 EthLib keccak256 (200 B, 48 rounds) has an explicit XOR-AND circuit with at most 75,392 AND gates",
       "status": "credited",
       "points": "195",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1215",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1215",
+        "problem": "keccak-proving",
+        "returned_points": "115",
+        "total_award_budgets": "72425",
+        "total_awarded": "71705",
+        "total_impact_points": "3736",
+        "total_initial_points": "67969",
+        "total_note_points": "10575",
+        "total_reserved_points": "720",
+        "total_returned_points": "9114",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -43,9 +60,9 @@
       ],
       "report": "reports/pr-409-84d9aa0f11df-c402931fc174.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48198239982",
-      "updatedAt": "2026-12-09T00:43:56.506Z",
+      "updatedAt": "2026-12-09T00:44:06.325Z",
       "commentId": 7535671506,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-343-34432c9ed47e-5b398715def8",
