@@ -20,13 +20,30 @@
       "impactReserve": "65",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-438-4220fe650c90-218c1490f1ef",
+        "status": "provisional",
+        "budget": 65,
+        "band_points": 21,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-69-e89cce226fc5-1eac7212c72d",
+            "points": "42",
+            "reason_excerpt": "The downstream four-round 1,767 AND-gate bound depends on pr-69's prefix law (prefixForms, suffixBound, witnessBound), ontoMix, linBits and the round model in its proof body. Verification confirms this use. witnessBound is the step that converts the 335 certified tests into the gate bound, which is a 335-dimensional test space versus a prefix-form space of at most 334 dimensions. The downstream statement is also written in pr-69's model. This is substantive reuse of the method, beyond citation or routine import. It is not band 3 because the downstream work contributes most of the new mathemati",
+            "reason_hash": "a2ea5bd0fd8d7c44eb3916db06b92dcf4dcd4cbbed94879657c0d161f42010ce"
+          }
+        ],
+        "reason": "Only pr-69 is an eligible dependency, and its proof-body use is verified and essential: the prefix law and witnessBound produce the final gate bound. The reuse is more than infrastructure, but the downstream result adds substantial new discovery, so band 2 is appropriate and band 3 is not. One band is not allocated and returns to the downstream contributor."
+      },
       "dependencies": [
         "pr-69-e89cce226fc5-1eac7212c72d"
       ],
       "report": "reports/pr-438-4220fe650c90-218c1490f1ef.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48358016369",
-      "updatedAt": "2026-12-09T18:00:59.148Z",
+      "updatedAt": "2026-12-09T18:01:05.081Z",
       "commentId": 7559403528,
       "needsResume": true
     },
