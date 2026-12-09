@@ -1,6 +1,78 @@
 {
   "entries": [
     {
+      "id": "pr-429-fb7abf2efef3-1ac3c951e154",
+      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
+      "chainId": 61999,
+      "repository": "MuncleUscles/keccak-proving",
+      "pr": 429,
+      "head": "fb7abf2efef3c46f90ecc97b15a62977583041a0",
+      "wallet": "0x8562799a4d8AC66F732fd47aF5c20018FF509f8F",
+      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
+      "protocolCommit": "bbc8ea8ac7a7b9c856eaedb01a9b18baa63c4c0a",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Bind the 47-word Annex C chi guard to native bits over KoalaBear with 171 carry bits and a 46-point bound",
+      "status": "credited",
+      "points": "380",
+      "walletTotalPoints": {
+        "impact_points": "1891",
+        "initial_points": "15436",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "17327",
+        "problem": "keccak-proving",
+        "returned_points": "1996",
+        "total_award_budgets": "78200",
+        "total_awarded": "77385",
+        "total_impact_points": "3840",
+        "total_initial_points": "73545",
+        "total_note_points": "10575",
+        "total_reserved_points": "815",
+        "total_returned_points": "10670",
+        "transferable": false
+      },
+      "awardBudget": "475",
+      "initialPaid": "380",
+      "impactReserve": "95",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-429-fb7abf2efef3-1ac3c951e154",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-427-d432a34f5e65-cdb0b0bcb06a",
+            "points": "62",
+            "reason_excerpt": "Substantive reuse of the pinned single-product decoder and sharp channel bounds, beyond routine infrastructure. The eligible record states that the equations recover the native AND bit 'on every pair of encoded inputs if and only if w meets the stated channel minimum.' Downstream, mod_of_decoder applies this exact result to establish product parity; chi_parity then combines the unit-product and center-product terms. The reused exact_peak bound also enters allFit, supporting exact_chi and the fixed witnesses in guard_bound. Replacing this dependency would require reconstructing representation-s",
+            "reason_hash": "3d48c469ceb394dc4cf12c66bc30331ef9b28f0500dd7e18dd9f3562fe520162"
+          },
+          {
+            "band": 1,
+            "id": "pr-88-06ecc1b9e3ad-4dbda1379290",
+            "points": "31",
+            "reason_excerpt": "Useful but replaceable known infrastructure. The eligible record supplies the finite-support inequality that the agreement fraction is 'at most d/|S|.' Downstream, sample_bound applies the exact artifact to the supplied polynomial and honest weighted chi polynomial on the image of agreeing challenges, then cancels the positive support size to obtain the 46-point count used by guard_bound. This is concrete mathematical use, but a standard polynomial root-count theorem could replace it; no discovery credit is warranted.",
+            "reason_hash": "7de484fad85a3977c9506161e131a7b240087e571a46b87b7539abc88914dfa4"
+          }
+        ],
+        "reason": "Allocate three bands total: 93 points from the existing 95-point attribution reserve, returning 2 points to the downstream contributor and leaving the 380-point upfront payout unchanged. The decoder foundation and classical sampling bound serve distinct mathematical roles; neither is credited merely for citation or import. The evidence supports substantive extension of an earlier single-product result rather than duplicate credit for the downstream chi construction, and shows no circular attribution. No recursive propagation or identity-based adjustment is made."
+      },
+      "dependencies": [
+        "pr-427-d432a34f5e65-cdb0b0bcb06a",
+        "pr-88-06ecc1b9e3ad-4dbda1379290"
+      ],
+      "report": "reports/pr-429-fb7abf2efef3-1ac3c951e154.json",
+      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48336020165",
+      "updatedAt": "2026-12-09T15:50:18.966Z",
+      "commentId": 7552667213,
+      "needsResume": true
+    },
+    {
       "id": "pr-435-a38eca07c270-78a16b4555db",
       "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
       "chainId": 61999,
@@ -112,78 +184,6 @@
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48313393304",
       "updatedAt": "2026-12-09T13:54:41.154Z",
       "commentId": 7503016767,
-      "needsResume": true
-    },
-    {
-      "id": "pr-429-fb7abf2efef3-1ac3c951e154",
-      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
-      "chainId": 61999,
-      "repository": "MuncleUscles/keccak-proving",
-      "pr": 429,
-      "head": "fb7abf2efef3c46f90ecc97b15a62977583041a0",
-      "wallet": "0x8562799a4d8AC66F732fd47aF5c20018FF509f8F",
-      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
-      "protocolCommit": "bbc8ea8ac7a7b9c856eaedb01a9b18baa63c4c0a",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Bind the 47-word Annex C chi guard to native bits over KoalaBear with 171 carry bits and a 46-point bound",
-      "status": "credited",
-      "points": "380",
-      "walletTotalPoints": {
-        "impact_points": "1891",
-        "initial_points": "15436",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "17327",
-        "problem": "keccak-proving",
-        "returned_points": "1996",
-        "total_award_budgets": "78200",
-        "total_awarded": "77385",
-        "total_impact_points": "3840",
-        "total_initial_points": "73545",
-        "total_note_points": "10575",
-        "total_reserved_points": "815",
-        "total_returned_points": "10670",
-        "transferable": false
-      },
-      "awardBudget": "475",
-      "initialPaid": "380",
-      "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-429-fb7abf2efef3-1ac3c951e154",
-        "status": "provisional",
-        "budget": 95,
-        "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 2,
-            "id": "pr-427-d432a34f5e65-cdb0b0bcb06a",
-            "points": "62",
-            "reason_excerpt": "Substantive reuse of the pinned single-product decoder and sharp channel bounds, beyond routine infrastructure. The eligible record states that the equations recover the native AND bit 'on every pair of encoded inputs if and only if w meets the stated channel minimum.' Downstream, mod_of_decoder applies this exact result to establish product parity; chi_parity then combines the unit-product and center-product terms. The reused exact_peak bound also enters allFit, supporting exact_chi and the fixed witnesses in guard_bound. Replacing this dependency would require reconstructing representation-s",
-            "reason_hash": "3d48c469ceb394dc4cf12c66bc30331ef9b28f0500dd7e18dd9f3562fe520162"
-          },
-          {
-            "band": 1,
-            "id": "pr-88-06ecc1b9e3ad-4dbda1379290",
-            "points": "31",
-            "reason_excerpt": "Useful but replaceable known infrastructure. The eligible record supplies the finite-support inequality that the agreement fraction is 'at most d/|S|.' Downstream, sample_bound applies the exact artifact to the supplied polynomial and honest weighted chi polynomial on the image of agreeing challenges, then cancels the positive support size to obtain the 46-point count used by guard_bound. This is concrete mathematical use, but a standard polynomial root-count theorem could replace it; no discovery credit is warranted.",
-            "reason_hash": "7de484fad85a3977c9506161e131a7b240087e571a46b87b7539abc88914dfa4"
-          }
-        ],
-        "reason": "Allocate three bands total: 93 points from the existing 95-point attribution reserve, returning 2 points to the downstream contributor and leaving the 380-point upfront payout unchanged. The decoder foundation and classical sampling bound serve distinct mathematical roles; neither is credited merely for citation or import. The evidence supports substantive extension of an earlier single-product result rather than duplicate credit for the downstream chi construction, and shows no circular attribution. No recursive propagation or identity-based adjustment is made."
-      },
-      "dependencies": [
-        "pr-427-d432a34f5e65-cdb0b0bcb06a",
-        "pr-88-06ecc1b9e3ad-4dbda1379290"
-      ],
-      "report": "reports/pr-429-fb7abf2efef3-1ac3c951e154.json",
-      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48313393304",
-      "updatedAt": "2026-12-09T13:52:57.108Z",
-      "commentId": 7552667213,
       "needsResume": true
     },
     {
