@@ -13,13 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Joint XOR-AND circuit for two pad10*1 EthLib keccak256 digests sharing a 136-byte prefix: at most 110,784 AND gates",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-409-84d9aa0f11df-c402931fc174",
+        "pr-284-751b173f1fc2-d52d55797f98"
+      ],
       "report": "reports/pr-424-abfd8cecb1ad-e90c8bf972e5.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48269711712",
-      "updatedAt": "2026-12-09T09:30:07.677Z",
+      "updatedAt": "2026-12-09T09:30:14.488Z",
       "commentId": 7546329076,
       "needsResume": true
     },
