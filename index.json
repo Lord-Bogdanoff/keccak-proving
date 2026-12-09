@@ -15,6 +15,23 @@
       "title": "Four query parities exclude three zero-slack 21-product Keccak slice profiles",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "375",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "375",
+        "problem": "keccak-proving",
+        "returned_points": "75",
+        "total_award_budgets": "77250",
+        "total_awarded": "76530",
+        "total_impact_points": "3798",
+        "total_initial_points": "72732",
+        "total_note_points": "10575",
+        "total_reserved_points": "720",
+        "total_returned_points": "10617",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-414-cb04c2356770-b04838d0133e.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48212522682",
-      "updatedAt": "2026-12-09T03:10:40.178Z",
+      "updatedAt": "2026-12-09T03:10:45.947Z",
       "commentId": 7538236995,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-413-4cc2c798a12b-508a7fb4c549",
