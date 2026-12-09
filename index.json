@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Detect an incorrect padded replay in the joint Annex C instance, segment and lane opening",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-242-4b0c1bb9cd4c-e623c0aed2b8"
+      ],
       "report": "reports/pr-439-679e53ac12ed-35bda5dca04d.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48357793616",
-      "updatedAt": "2026-12-09T17:16:23.099Z",
+      "updatedAt": "2026-12-09T17:16:29.787Z",
       "commentId": 7559373875,
       "needsResume": true
     },
