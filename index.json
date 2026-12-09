@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-413-4cc2c798a12b-508a7fb4c549",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-69-e89cce226fc5-1eac7212c72d",
+            "points": "62",
+            "reason_excerpt": "Substantive reuse of the prefix-law and difference-test machinery, not merely citation of the earlier 1,614 bound. The downstream proof uses prefixForms and witnessBound to turn 615 certified eighth-difference tests per output into a 307-gate prefix obstruction and 1,600 further gates. Its eighth-order construction also generalizes the earlier fourth-difference formula. Replacing this machinery would require rebuilding a central mathematical bridge from difference certificates to circuit lower bounds, beyond routine model infrastructure. Band3 is not justified: the downstream work supplies the",
+            "reason_hash": "397bce019aa9c2a72d1194425c816b5f771d851ac5f2756c72ef1a098d89a077"
+          }
+        ],
+        "reason": "Award two bands, totaling 62 points from the existing 95-point reserve; return the remaining 33 points to the downstream contributor, leaving the upfront payout unchanged. The verified proof-body use is supported by a concrete mathematical role. The reused components are assessed together as one dependency, without separate credit for imports, model definitions or the earlier numerical theorem. No artificial splitting, circular attribution or duplicate allocation is evidenced. The remaining band is not warranted by the demonstrated impact."
+      },
       "dependencies": [
         "pr-69-e89cce226fc5-1eac7212c72d"
       ],
       "report": "reports/pr-413-4cc2c798a12b-508a7fb4c549.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48210038077",
-      "updatedAt": "2026-12-09T02:48:37.283Z",
+      "updatedAt": "2026-12-09T02:48:45.647Z",
       "commentId": 7537746753,
       "needsResume": true
     },
