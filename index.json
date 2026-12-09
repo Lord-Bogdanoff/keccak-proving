@@ -20,13 +20,30 @@
       "impactReserve": "45",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-409-84d9aa0f11df-c402931fc174",
+        "status": "provisional",
+        "budget": 45,
+        "band_points": 15,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-284-751b173f1fc2-d52d55797f98",
+            "points": "30",
+            "reason_excerpt": "Substantive reuse beyond routine infrastructure: the downstream proof applies penult24 to its 73,600-gate intermediate program, obtaining the final 1,792-gate two-round digest read-out and hence the exact 75,392 bound. The eligible excerpt explicitly guarantees this composable k + 1792 construction. Replacing it with the previous read-out would lose the demonstrated 64-gate improvement. Its wire-cost and affine-wire framework also supports composition and compilation, but is not counted as a separate award.",
+            "reason_hash": "3fd426b4189f1acc9bf2dfd617b59786de3ddb762203493751ae202b92c27081"
+          }
+        ],
+        "reason": "Award two bands, paying 30 points from the existing 45-point reserve; the remaining 15 returns to the downstream contributor, with upfront payment unchanged. The specialized gadget has concrete mathematical consequences, not merely citation or import use. Band3 is not justified: the demonstrated improvement is bounded, and the downstream result supplies substantial additional EthLib bridging, absorption and explicit-mask compilation. The evidence shows a direct earlier-to-downstream dependency, with no demonstrated circular attribution or artificial splitting; overlapping infrastructure and ga"
+      },
       "dependencies": [
         "pr-284-751b173f1fc2-d52d55797f98"
       ],
       "report": "reports/pr-409-84d9aa0f11df-c402931fc174.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48194787567",
-      "updatedAt": "2026-12-09T00:38:40.166Z",
+      "updatedAt": "2026-12-09T00:38:53.264Z",
       "commentId": 7535671506,
       "needsResume": true
     },
