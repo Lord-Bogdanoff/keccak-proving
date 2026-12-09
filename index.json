@@ -15,6 +15,23 @@
       "title": "Every radius-three ball must supply 1,600 samples in the 26-variable full-round Keccak rank method",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "keccak-proving",
+        "returned_points": "30",
+        "total_award_budgets": "77400",
+        "total_awarded": "76680",
+        "total_impact_points": "3798",
+        "total_initial_points": "72882",
+        "total_note_points": "10575",
+        "total_reserved_points": "720",
+        "total_returned_points": "10647",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-423-bd2233c3759c-4d3d3874b5aa.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48300769537",
-      "updatedAt": "2026-12-09T12:35:47.813Z",
+      "updatedAt": "2026-12-09T12:35:54.169Z",
       "commentId": 7544656222,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-425-99823fb144f7-5bda1a57c036",
