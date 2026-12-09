@@ -13,13 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Two-block Keccak sponge wires match the padded state on the 13-bit cube",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-10-aa398be78c2d-f6c115ff234a",
+        "pr-44-f000c7401e14-26adf572ef74"
+      ],
       "report": "reports/pr-426-e8e99554067e-38a16e7f64c8.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48373351339",
-      "updatedAt": "2026-12-09T18:42:02.491Z",
+      "updatedAt": "2026-12-09T18:42:08.742Z",
       "commentId": 7561464663,
       "needsResume": true
     },
