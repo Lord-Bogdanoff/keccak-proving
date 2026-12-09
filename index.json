@@ -15,6 +15,23 @@
       "title": "Keccak-256 sponge indifferentiability with the tight Bertoni et al. bound: EthLib Keccak256Indifferentiable proved",
       "status": "credited",
       "points": "4200",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "4483",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "4483",
+        "problem": "keccak-proving",
+        "returned_points": "1463",
+        "total_award_budgets": "76625",
+        "total_awarded": "75905",
+        "total_impact_points": "3736",
+        "total_initial_points": "72169",
+        "total_note_points": "10575",
+        "total_reserved_points": "720",
+        "total_returned_points": "10554",
+        "transferable": false
+      },
       "awardBudget": "4200",
       "initialPaid": "2760",
       "impactReserve": "1440",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-411-5033a9749615-e3aced3fa208.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48199939579",
-      "updatedAt": "2026-12-09T01:11:25.111Z",
+      "updatedAt": "2026-12-09T01:11:30.709Z",
       "commentId": 7536361897,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-343-34432c9ed47e-5b398715def8",
