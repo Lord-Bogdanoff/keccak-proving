@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact 640-AND cost of global Keccak χ parity with arbitrary gate sharing",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-418-5435b2719b92-e8bed45e0813.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48246070548",
-      "updatedAt": "2026-12-09T07:01:35.566Z",
+      "updatedAt": "2026-12-09T07:01:43.057Z",
       "commentId": 7541421109,
       "needsResume": true
     },
