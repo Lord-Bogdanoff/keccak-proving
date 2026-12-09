@@ -15,15 +15,32 @@
       "title": "Detect an incorrect padded replay in the joint Annex C instance, segment and lane opening",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "1953",
+        "initial_points": "16023",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "17976",
+        "problem": "keccak-proving",
+        "returned_points": "2063",
+        "total_award_budgets": "79500",
+        "total_awarded": "78715",
+        "total_impact_points": "3933",
+        "total_initial_points": "74782",
+        "total_note_points": "10575",
+        "total_reserved_points": "785",
+        "total_returned_points": "10867",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [
         "pr-242-4b0c1bb9cd4c-e623c0aed2b8"
       ],
       "report": "reports/pr-439-679e53ac12ed-35bda5dca04d.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48357793616",
-      "updatedAt": "2026-12-09T17:24:39.521Z",
+      "updatedAt": "2026-12-09T17:24:47.976Z",
       "commentId": 7559373875,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-343-34432c9ed47e-5b398715def8",
