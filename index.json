@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exactly 107 carry bits suffice and are necessary for the pinned Annex C masked parity decoder over KoalaBear",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-273-c45483b3c4b4-d7b87b5e047d"
+      ],
       "report": "reports/pr-427-d432a34f5e65-cdb0b0bcb06a.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48302825225",
-      "updatedAt": "2026-12-09T12:45:50.447Z",
+      "updatedAt": "2026-12-09T12:45:56.686Z",
       "commentId": 7551115383,
       "needsResume": true
     },
