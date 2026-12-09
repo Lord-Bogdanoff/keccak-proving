@@ -1,6 +1,70 @@
 {
   "entries": [
     {
+      "id": "pr-444-17832ee186fd-3e6d6060d752",
+      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
+      "chainId": 61999,
+      "repository": "MuncleUscles/keccak-proving",
+      "pr": 444,
+      "head": "17832ee186fd0fbf11b839950d68915c1d473cef",
+      "wallet": "0x1C9066592C71A1BBFA9C1C1Dc697aDAd983555b2",
+      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
+      "protocolCommit": "18e5ad97b9a5085442fc4f6fd7dc2630a5edb32d",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Three rounds of EthLib Keccak-f[1600] at depth three with row-local first-stage products need 3,200 AND gates",
+      "status": "credited",
+      "points": "380",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "380",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "380",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "80300",
+        "total_awarded": "79420",
+        "total_impact_points": "3975",
+        "total_initial_points": "75445",
+        "total_note_points": "10575",
+        "total_reserved_points": "880",
+        "total_returned_points": "10890",
+        "transferable": false
+      },
+      "awardBudget": "475",
+      "initialPaid": "380",
+      "impactReserve": "95",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-444-17832ee186fd-3e6d6060d752",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-435-a38eca07c270-78a16b4555db",
+            "points": "62",
+            "reason_excerpt": "The downstream proof body uses pr-435 in three load-bearing ways, and the use was independently verified. (1) It adopts pr-435's depth-three Circuit/Aff model, so the downstream statement is posed in that model. (2) It uses the degree-8 coefficient formula coef_P with its evaluator kapN, kapN_eq, kapN_shz and the prL lemmas. The 25 row certificates are checked against this formula, and kapN_shz extends them from z=0 to all 64 z. (3) It uses stage23_count with out_independent, which gives the later-stage half of the bound, m1 + 1600 <= k. Without these the downstream theorem would need a rebuil",
+            "reason_hash": "e6f8e1370dcbd4ecdbf01324aff143fc1d925788d7e5d5c9ddc65bb557e7edc0"
+          }
+        ],
+        "reason": "Only one dependency is eligible. The verified proof-body use of pr-435 (circuit model, degree-8 coefficient evaluator, stage23_count) is essential, so it earns band 2. It does not reach band 3 because the downstream's main novelty is separate. One band is allocated out of the three allowed, and the rest of the reserve is left unspent and returns to the downstream contributor."
+      },
+      "dependencies": [
+        "pr-435-a38eca07c270-78a16b4555db"
+      ],
+      "report": "reports/pr-444-17832ee186fd-3e6d6060d752.json",
+      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48428917154",
+      "updatedAt": "2026-12-09T23:51:12.330Z",
+      "commentId": 7568493192,
+      "needsResume": true
+    },
+    {
       "id": "pr-445-ebaf7438fc84-40db4a2ac779",
       "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
       "chainId": 61999,
@@ -62,70 +126,6 @@
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48428917154",
       "updatedAt": "2026-12-09T23:50:51.997Z",
       "commentId": 7569070670,
-      "needsResume": true
-    },
-    {
-      "id": "pr-444-17832ee186fd-3e6d6060d752",
-      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
-      "chainId": 61999,
-      "repository": "MuncleUscles/keccak-proving",
-      "pr": 444,
-      "head": "17832ee186fd0fbf11b839950d68915c1d473cef",
-      "wallet": "0x1C9066592C71A1BBFA9C1C1Dc697aDAd983555b2",
-      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
-      "protocolCommit": "18e5ad97b9a5085442fc4f6fd7dc2630a5edb32d",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Three rounds of EthLib Keccak-f[1600] at depth three with row-local first-stage products need 3,200 AND gates",
-      "status": "credited",
-      "points": "380",
-      "walletTotalPoints": {
-        "impact_points": "0",
-        "initial_points": "380",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "380",
-        "problem": "keccak-proving",
-        "returned_points": "0",
-        "total_award_budgets": "80300",
-        "total_awarded": "79420",
-        "total_impact_points": "3975",
-        "total_initial_points": "75445",
-        "total_note_points": "10575",
-        "total_reserved_points": "880",
-        "total_returned_points": "10890",
-        "transferable": false
-      },
-      "awardBudget": "475",
-      "initialPaid": "380",
-      "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-444-17832ee186fd-3e6d6060d752",
-        "status": "provisional",
-        "budget": 95,
-        "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 2,
-            "id": "pr-435-a38eca07c270-78a16b4555db",
-            "points": "62",
-            "reason_excerpt": "The downstream proof body uses pr-435 in three load-bearing ways, and the use was independently verified. (1) It adopts pr-435's depth-three Circuit/Aff model, so the downstream statement is posed in that model. (2) It uses the degree-8 coefficient formula coef_P with its evaluator kapN, kapN_eq, kapN_shz and the prL lemmas. The 25 row certificates are checked against this formula, and kapN_shz extends them from z=0 to all 64 z. (3) It uses stage23_count with out_independent, which gives the later-stage half of the bound, m1 + 1600 <= k. Without these the downstream theorem would need a rebuil",
-            "reason_hash": "e6f8e1370dcbd4ecdbf01324aff143fc1d925788d7e5d5c9ddc65bb557e7edc0"
-          }
-        ],
-        "reason": "Only one dependency is eligible. The verified proof-body use of pr-435 (circuit model, degree-8 coefficient evaluator, stage23_count) is essential, so it earns band 2. It does not reach band 3 because the downstream's main novelty is separate. One band is allocated out of the three allowed, and the rest of the reserve is left unspent and returns to the downstream contributor."
-      },
-      "dependencies": [
-        "pr-435-a38eca07c270-78a16b4555db"
-      ],
-      "report": "reports/pr-444-17832ee186fd-3e6d6060d752.json",
-      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48424486177",
-      "updatedAt": "2026-12-09T23:18:17.363Z",
-      "commentId": 7568493192,
       "needsResume": true
     },
     {
