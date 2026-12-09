@@ -13,15 +13,20 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Four Keccak-f[1600] rounds need at least 1,767 AND gates in the unrestricted XOR-AND model",
-      "status": "provisional",
-      "points": "0",
+      "status": "credited",
+      "points": "260",
+      "awardBudget": "325",
+      "initialPaid": "260",
+      "impactReserve": "65",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-69-e89cce226fc5-1eac7212c72d"
       ],
       "report": "reports/pr-438-4220fe650c90-218c1490f1ef.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48358016369",
-      "updatedAt": "2026-12-09T17:59:21.666Z",
+      "updatedAt": "2026-12-09T17:59:27.417Z",
       "commentId": 7559403528,
       "needsResume": true
     },
