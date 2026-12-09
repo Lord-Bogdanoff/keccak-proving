@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-445-ebaf7438fc84-40db4a2ac779",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-435-a38eca07c270-78a16b4555db",
+            "points": "62",
+            "reason_excerpt": "Substantive reuse beyond routine infrastructure: the downstream proof uses the earlier exact degree-eight diagonal certificates through last_all and coef_P to establish independence of all 1,600 outputs modulo degree seven. That independence drives both the 1,600-gate stage-3 bound and the strict-pair argument forcing at least 58 stage-2 gates. It also directly reuses the earlier 800-gate stage-1 result and the bits_three correctness bridge. Replacing the Keccak-specific certificates would require substantial mathematical work, not merely substituting standard infrastructure. These interconnec",
+            "reason_hash": "ac2e7e2dae3a03420e6efb91b5227abe93eb8cd3c5fd7b2e481887917b9e818e"
+          }
+        ],
+        "reason": "Award two bands, totaling 62 points from the existing 95-point reserve; the remaining 33 points return to the downstream contributor, with the upfront payout unchanged. The verified proof demonstrates meaningful use of the earlier mathematical artifacts rather than citation-only dependence. The new strict-pair counting argument remains the downstream contribution. The evidence supports substantive foundational reuse, but does not establish unusually strong impact warranting band3. No additional award is justified by generic infrastructure, duplicated attribution, or artificial subdivision."
+      },
       "dependencies": [
         "pr-435-a38eca07c270-78a16b4555db"
       ],
       "report": "reports/pr-445-ebaf7438fc84-40db4a2ac779.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48428917154",
-      "updatedAt": "2026-12-09T23:50:26.887Z",
+      "updatedAt": "2026-12-09T23:50:33.349Z",
       "commentId": 7569070670,
       "needsResume": true
     },
