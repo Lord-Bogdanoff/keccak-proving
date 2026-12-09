@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Three rounds of EthLib Keccak-f[1600] need at least 2,458 AND gates at multiplicative depth three",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-445-ebaf7438fc84-40db4a2ac779.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48428917154",
-      "updatedAt": "2026-12-09T23:43:01.404Z",
+      "updatedAt": "2026-12-09T23:43:06.990Z",
       "commentId": 7569070670,
       "needsResume": true
     },
