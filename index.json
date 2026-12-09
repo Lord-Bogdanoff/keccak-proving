@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Three rounds of EthLib Keccak-f[1600] at depth three with row-local first-stage products need 3,200 AND gates",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-435-a38eca07c270-78a16b4555db"
+      ],
       "report": "reports/pr-444-17832ee186fd-3e6d6060d752.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48424486177",
-      "updatedAt": "2026-12-09T23:08:52.721Z",
+      "updatedAt": "2026-12-09T23:08:59.155Z",
       "commentId": 7568493192,
       "needsResume": true
     },
