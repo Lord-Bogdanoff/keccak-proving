@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Exactly 107 carry bits suffice and are necessary for the pinned Annex C masked parity decoder over KoalaBear",
       "status": "credited",
-      "points": "260",
+      "points": "283",
       "walletTotalPoints": {
         "impact_points": "1891",
         "initial_points": "15033",
@@ -35,15 +35,15 @@
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "23",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-427-d432a34f5e65-cdb0b0bcb06a",
-        "status": "provisional",
+        "status": "settled",
         "budget": 65,
         "band_points": 21,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "42",
+        "returned_points": "23",
         "allocations": [
           {
             "band": 2,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-427-d432a34f5e65-cdb0b0bcb06a.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48305909446",
-      "updatedAt": "2026-12-09T13:13:45.754Z",
+      "updatedAt": "2026-12-09T13:13:54.134Z",
       "commentId": 7551115383,
       "needsResume": true
     },
