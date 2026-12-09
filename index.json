@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Bind the 47-word Annex C chi guard to native bits over KoalaBear with 171 carry bits and a 46-point bound",
       "status": "credited",
-      "points": "380",
+      "points": "382",
       "walletTotalPoints": {
         "impact_points": "1891",
         "initial_points": "15436",
@@ -35,15 +35,15 @@
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "2",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-429-fb7abf2efef3-1ac3c951e154",
-        "status": "provisional",
+        "status": "settled",
         "budget": 95,
         "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "93",
+        "returned_points": "2",
         "allocations": [
           {
             "band": 2,
@@ -68,7 +68,7 @@
       ],
       "report": "reports/pr-429-fb7abf2efef3-1ac3c951e154.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48336020165",
-      "updatedAt": "2026-12-09T15:52:07.825Z",
+      "updatedAt": "2026-12-09T15:52:16.824Z",
       "commentId": 7552667213,
       "needsResume": true
     },
