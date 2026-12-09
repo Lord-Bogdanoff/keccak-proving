@@ -15,15 +15,32 @@
       "title": "Exact 640-AND cost of global Keccak χ parity with arbitrary gate sharing",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "77250",
+        "total_awarded": "76530",
+        "total_impact_points": "3798",
+        "total_initial_points": "72732",
+        "total_note_points": "10575",
+        "total_reserved_points": "720",
+        "total_returned_points": "10617",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [
         "pr-384-eebff0490d9e-1f1209ddcc71"
       ],
       "report": "reports/pr-418-5435b2719b92-e8bed45e0813.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48246070548",
-      "updatedAt": "2026-12-09T07:03:11.557Z",
+      "updatedAt": "2026-12-09T07:03:23.245Z",
       "commentId": 7541421109,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-80-86636c7a3c29-8ed425c611ca",
