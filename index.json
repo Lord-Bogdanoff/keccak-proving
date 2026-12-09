@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Authenticate 64 Keccak input slices over an odd field",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-440-9059560bdd7d-a059696b7381.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48384708740",
-      "updatedAt": "2026-12-09T19:34:08.371Z",
+      "updatedAt": "2026-12-09T19:34:16.850Z",
       "commentId": 7562634454,
       "needsResume": true
     },
