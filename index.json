@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-444-17832ee186fd-3e6d6060d752",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-435-a38eca07c270-78a16b4555db",
+            "points": "62",
+            "reason_excerpt": "The downstream proof body uses pr-435 in three load-bearing ways, and the use was independently verified. (1) It adopts pr-435's depth-three Circuit/Aff model, so the downstream statement is posed in that model. (2) It uses the degree-8 coefficient formula coef_P with its evaluator kapN, kapN_eq, kapN_shz and the prL lemmas. The 25 row certificates are checked against this formula, and kapN_shz extends them from z=0 to all 64 z. (3) It uses stage23_count with out_independent, which gives the later-stage half of the bound, m1 + 1600 <= k. Without these the downstream theorem would need a rebuil",
+            "reason_hash": "e6f8e1370dcbd4ecdbf01324aff143fc1d925788d7e5d5c9ddc65bb557e7edc0"
+          }
+        ],
+        "reason": "Only one dependency is eligible. The verified proof-body use of pr-435 (circuit model, degree-8 coefficient evaluator, stage23_count) is essential, so it earns band 2. It does not reach band 3 because the downstream's main novelty is separate. One band is allocated out of the three allowed, and the rest of the reserve is left unspent and returns to the downstream contributor."
+      },
       "dependencies": [
         "pr-435-a38eca07c270-78a16b4555db"
       ],
       "report": "reports/pr-444-17832ee186fd-3e6d6060d752.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48424486177",
-      "updatedAt": "2026-12-09T23:17:51.521Z",
+      "updatedAt": "2026-12-09T23:17:57.992Z",
       "commentId": 7568493192,
       "needsResume": true
     },
