@@ -15,15 +15,32 @@
       "title": "Authenticate 64 Keccak input slices over an odd field",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "1995",
+        "initial_points": "16023",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "18018",
+        "problem": "keccak-proving",
+        "returned_points": "2063",
+        "total_award_budgets": "79825",
+        "total_awarded": "79040",
+        "total_impact_points": "3975",
+        "total_initial_points": "75065",
+        "total_note_points": "10575",
+        "total_reserved_points": "785",
+        "total_returned_points": "10890",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [
         "pr-88-06ecc1b9e3ad-4dbda1379290"
       ],
       "report": "reports/pr-440-9059560bdd7d-a059696b7381.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48384708740",
-      "updatedAt": "2026-12-09T19:36:48.361Z",
+      "updatedAt": "2026-12-09T19:36:58.236Z",
       "commentId": 7562634454,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-343-34432c9ed47e-5b398715def8",
