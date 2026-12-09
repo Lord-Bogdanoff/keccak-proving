@@ -13,15 +13,20 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "EthLib keccak256 on 20-byte inputs (addresses, account-trie keys) has an explicit XOR-AND circuit with at most 36,672 AND gates",
-      "status": "provisional",
-      "points": "0",
+      "status": "credited",
+      "points": "520",
+      "awardBudget": "650",
+      "initialPaid": "520",
+      "impactReserve": "130",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-284-751b173f1fc2-d52d55797f98"
       ],
       "report": "reports/pr-408-7c6f3ef63a9c-ba8cc06b3aa0.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48191399859",
-      "updatedAt": "2026-12-09T00:12:23.783Z",
+      "updatedAt": "2026-12-09T00:12:30.185Z",
       "commentId": 7535197498,
       "needsResume": true
     },
