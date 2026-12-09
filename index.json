@@ -20,13 +20,30 @@
       "impactReserve": "65",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-427-d432a34f5e65-cdb0b0bcb06a",
+        "status": "provisional",
+        "budget": 65,
+        "band_points": 21,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-273-c45483b3c4b4-d7b87b5e047d",
+            "points": "42",
+            "reason_excerpt": "Substantive reuse of the pinned encoder's all-input binary decoder contract: count_bit applies the earlier result to identify masked convolution parity with the native AND bit, and exact_decoder consumes that equality to prove correctness for every sufficient carry width. The proof also reuses the artifact's shift and XOR lemmas in the binary-product bridge. Replacing this contribution would require re-establishing the table-specific decoder contract, not merely substituting generic infrastructure. Credit is for the demonstrated formal reuse, not discovery of the native construction or the dow",
+            "reason_hash": "736a577cfe24290b54560b79e75e1aa08095e71a64d609df7a2ce7ce016fa642"
+          }
+        ],
+        "reason": "Award two bands for one integrated, specialized dependency; do not split its tables, lemmas and decoder theorem into separate awards. The evidence supports more than routine infrastructure use, but not unusually strong impact warranting band3: the downstream heavy-word classification, attained extrema and sharp-width argument remain distinct work. No circular or duplicate allocation is evidenced. The allocation pays 42 points from the existing 65-point reserve; the remaining 23 return to the downstream contributor, with the 260-point upfront payout unchanged."
+      },
       "dependencies": [
         "pr-273-c45483b3c4b4-d7b87b5e047d"
       ],
       "report": "reports/pr-427-d432a34f5e65-cdb0b0bcb06a.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/48302825225",
-      "updatedAt": "2026-12-09T12:54:41.643Z",
+      "updatedAt": "2026-12-09T12:54:49.948Z",
       "commentId": 7551115383,
       "needsResume": true
     },
