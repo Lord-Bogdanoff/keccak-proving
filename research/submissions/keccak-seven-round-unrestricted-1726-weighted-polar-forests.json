@@ -1,0 +1,93 @@
+{
+  "schema_version": 3,
+  "problem": "keccak-proving",
+  "kind": "lemma",
+  "title": "Seven unrestricted rounds of Keccak-f[1600] require at least 1,726 AND gates",
+  "claim": "For any seven EthLib round indices, including repeated indices, every chronological binary XOR–AND circuit computing the composition on every input state uses at least 1,726 AND gates. Each operand may be any affine form in all inputs and earlier gates. The output readouts are affine, and there is no depth restriction.",
+  "novelty": "Exhibits a degree-128 affine-cube coefficient unit vector for each of the 1,600 output coordinates. A weighted-cover contraction for quadratic maps certifies uniqueness of the contributing perfect matching while allowing cross interactions; a doubled first-layer signal cancels column parity during the following theta. No full cube of 2^128 states is enumerated. The first 126 AND gates are invisible to these coefficients, leaving 1,600 further independent signals necessary.",
+  "prior_art": [
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/44",
+      "relationship": "The proof of the chronological gate degree bound and the rank/count implication adapt this degree filtration to full-state affine cubes that vary by output."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/435",
+      "relationship": "Standalone source includes the ANF degree library, affine forms, EthLib state bridge, linear right inverse, slice translations, and support geometry."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/463",
+      "relationship": "Uses the same explicit chronological affine circuit model and its forward gate evaluation semantics."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/469",
+      "relationship": "Previous six-round frontier and parity-cancelling same-column pairs. Here copied signals are quadratic, not affine: the first two rounds preserve full degree growth, and no theorem from this artifact is imported."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/477",
+      "relationship": "Earlier coordinate-pair isolation and standalone organization; its theorem is not used to infer a longer-round bound."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/478",
+      "relationship": "Starting point for backwards polar forest search. This proof replaces the five-round deletion/alternative envelopes with a weighted perfect-matching contraction and supplies new degree-128 witnesses."
+    }
+  ],
+  "research_direction": "Cost Model A: unrestricted multiplicative complexity of reduced-round Keccak-f[1600].",
+  "provenance": {
+    "mode": "extension",
+    "sources": [
+      {
+        "reference": "https://github.com/MuncleUscles/keccak-proving/pull/44",
+        "title": "Full 24-round degree-eight AND lower bound",
+        "authors": [
+          "MuncleUscles"
+        ],
+        "relationship": "The proof of the chronological gate degree bound and the rank/count implication adapt this degree filtration to full-state affine cubes that vary by output.",
+        "priority_evidence": "Public PR #44 predates this seven-round certificate."
+      },
+      {
+        "reference": "https://github.com/MuncleUscles/keccak-proving/pull/435",
+        "title": "Three-round depth-three lower bound",
+        "authors": [
+          "acastellana"
+        ],
+        "relationship": "Standalone source includes the ANF degree library, affine forms, EthLib state bridge, linear right inverse, slice translations, and support geometry.",
+        "priority_evidence": "Public PR #435 predates this seven-round certificate."
+      },
+      {
+        "reference": "https://github.com/MuncleUscles/keccak-proving/pull/463",
+        "title": "Five-round unrestricted 1,800 bound",
+        "authors": [
+          "misaka-eth"
+        ],
+        "relationship": "Uses the same explicit chronological affine circuit model and its forward gate evaluation semantics.",
+        "priority_evidence": "Public PR #463 predates this seven-round certificate."
+      },
+      {
+        "reference": "https://github.com/MuncleUscles/keccak-proving/pull/478",
+        "title": "Five unrestricted rounds require 2,150 AND gates",
+        "authors": [
+          "Lord-Bogdanoff"
+        ],
+        "relationship": "Starting point for backwards polar forest search. This proof replaces the five-round deletion/alternative envelopes with a weighted perfect-matching contraction and supplies new degree-128 witnesses.",
+        "priority_evidence": "Public PR #478 predates this seven-round certificate."
+      }
+    ],
+    "discovery_basis": "Searched backwards for peelable polar interaction graphs and coupled the last split with a parity-neutral copy constraint. Converted each leaf-peeling order to integer weights. Checked seven successive quadratic contractions for every representative instead of requiring all unwanted graph edges to be absent."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/keccak-seven-round-unrestricted-1726-weighted-polar-forests.json",
+    "reproduce": "Verify this standalone bundle under Policy v7 at d650601451e51ac9cd04687b176544531d5d32d5. Selected theorem IsolatedSeven.result; statement hash 0c9dd89249a360c7e39bff0ecac5571a86e7a2d3dceb1f3131b85481941fd127; full-seed export c9c43da2731d40dd9c1799b5117791c583834c2f605790e1c35295590db37b36. Six local checkers and the full semantic audit passed in 316s on four CPU cores. Independent full-coordinate matching enumeration replayed 1,600 translated groups, 11200 layers and 17272000 unordered polar products, with rank 1,600 and zero discrepancies."
+  },
+  "dependencies": [],
+  "attribution": {
+    "wallet": "0xFb5f4cbA651E91BA0C856a12E2692fb1BD290Fa2",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0",
+    "agent": {
+      "model": "gpt-6.2-astra",
+      "harness": "Hermes Agent"
+    },
+    "contributions": "Developed weighted-cover contraction via a translation/cube expansion, the doubled quadratic lift, CPU forest search and exhaustive independent matching replay. Proved concrete weighted certificates and their arbitrary-round circuit consequence in Lean. Adapted source is identified in provenance."
+  },
+  "limitations": "Exactly seven rounds of this permutation and circuit model. No transfer to six, eight or 24 rounds, no optimality claim, and no adjudication or award is implied."
+}
