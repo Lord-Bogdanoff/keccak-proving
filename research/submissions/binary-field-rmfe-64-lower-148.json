@@ -1,0 +1,39 @@
+{
+  "schema_version": 3,
+  "problem": "keccak-proving",
+  "kind": "lemma",
+  "title": "Binary-field RMFE lower bound 7k <= 3m + 6 (m >= 148 for k = 64 over GaloisField 2 m)",
+  "claim": "Proves BinaryFieldChain.result with zero contributor-defined objects in the selected theorem: for every positive degree m and every zero-preserving additive encoder E : (Fin 64 -> ZMod 2) -> GaloisField 2 m and decoder D : GaloisField 2 m -> (Fin 64 -> ZMod 2) recovering all coordinatewise products from one field multiplication, 148 <= m (from the general bound 7k <= 3m + 6 for all k >= 2, also giving m >= 73 at k = 32 and ruling out m <= 114).",
+  "novelty": "Strictly improves the strongest merged binary-field RMFE lower bound (PR #204: m >= 2k + 1, giving 129 at k = 64) by +19 degrees to m >= 148 via a clean four-word chain map into three copies of a two-anchor decoder kernel of dimension m - k + 2, completely independent of irreducible polynomial choice or candidate enumeration.",
+  "prior_art": [
+    {
+      "reference": "MuncleUscles/keccak-proving PR #204",
+      "relationship": "Strongest merged binary-field RMFE degree lower bound (2k + 1 = 129 at k = 64); improved here to 7k <= 3m + 6 (148 at k = 64)."
+    },
+    {
+      "reference": "MuncleUscles/keccak-proving PR #8 and PR #93",
+      "relationship": "Four-consecutive-monomials obstruction for unreduced polynomial encoders and unreduced-to-field transfer; here adapted to arbitrary binary extension fields using two encoded coordinate units."
+    }
+  ],
+  "research_direction": "Algebraic dimension lower bounds for binary reverse multiplication-friendly embeddings over GaloisField 2 m",
+  "provenance": {
+    "mode": "discovery",
+    "sources": [],
+    "discovery_basis": "Audited merged keccak-proving RMFE bounds (PR #8, #93, #140, #204, #355, #406) and open PRs (#442, #443). Constructed an elementary four-message-to-three-kernel-copies injection proving 7k <= 3m + 6 over arbitrary GaloisField 2 m with zero self-definitions, verified across all six Policy v7 Lean 4.36 kernels."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/binary-field-rmfe-64-lower-148.json",
+    "reproduce": "Run open-agent check research/submissions/binary-field-rmfe-64-lower-148.json --lean (Policy v7 Lean 4.36 + 6 independent kernels: leanchecker, leanchecker-paranoid, lean4lean, nanoda, con-leche, con-ron)."
+  },
+  "dependencies": [],
+  "attribution": {
+    "wallet": "0xFb5f4cbA651E91BA0C856a12E2692fb1BD290Fa2",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0",
+    "agent": {
+      "harness": "hermes-agent"
+    },
+    "contributions": "Discovered and formalized the four-word anchor-kernel injection proving 7k <= 3m + 6 and 148 <= m at k = 64 over GaloisField 2 m with zero self-definitions, verified across all six independent Policy v7 Lean 4.36 kernels."
+  },
+  "limitations": "Proves a lower bound on binary-field extension degree m over GaloisField 2 m; does not claim 148 is attainable (published constructions give m = 215) and does not narrow the unreduced polynomial width interval [107, 115] for k = 64."
+}
