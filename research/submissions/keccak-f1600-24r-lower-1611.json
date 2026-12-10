@@ -1,0 +1,49 @@
+{
+  "schema_version": 3,
+  "problem": "keccak-proving",
+  "kind": "lemma",
+  "title": "Unconditional 24-round Keccak-f[1600] AND-gate lower bound >= 1,611 and shared-discrepancy rank tradeoff",
+  "claim": "Proves Lane24.robustRecord in the unrestricted binary XOR/AND circuit model of PR #10 (no depth or locality restriction): (1) every circuit computing all 24 rounds of Keccak-f[1600] on all 1,600 output bits requires at least 1,611 binary AND gates (strictly improving the merged six-kernel formal record of 1,606 in PR #44 by +5 gates); and (2) proves the general shared-discrepancy rank-error tradeoff 1,600 <= max(g - 11, 0) + r whenever the 1,600 output discrepancy functions lie in the linear span of r arbitrary shared Boolean signals (including the PR #10 38,400-AND upper endpoint).",
+  "novelty": "Strictly improves the repository's strongest six-kernel formal unconditional 24-round Keccak-f[1600] AND-gate lower bound from 1,606 (PR #44) to 1,611 (+5 gates) and generalizes exact computation to a shared-discrepancy rank-error tradeoff 1,600 <= max(g - 11, 0) + r by certifying 1,600 linearly independent ANF coefficient vectors of weight >= 13 across 131,072 inputs via tiled packed evaluation inside Lean.",
+  "prior_art": [
+    {
+      "reference": "MuncleUscles/keccak-proving PR #10 (pr-10-aa398be78c2d-f6c115ff234a)",
+      "relationship": "Defined the unrestricted binary XOR/AND circuit model and 38,400-AND upper bound reused as a pinned dependency."
+    },
+    {
+      "reference": "MuncleUscles/keccak-proving PR #44",
+      "relationship": "Established the merged six-kernel formal unconditional 24-round lower bound of 1,606 AND gates; we adapt the Boolean-degree / packed evaluator / four-row rank certificate framework to prove 1,611 AND gates (+5) and the shared-discrepancy tradeoff."
+    },
+    {
+      "reference": "MuncleUscles/keccak-proving PR #257 (research note) and PR #199 / #388",
+      "relationship": "Non-formal research notes reporting numerical lower bounds (1,611 / 1,621 / 1,622); this submission delivers a full six-kernel-verified Lean 4.36 formal proof of 1,611 and the rank-error tradeoff."
+    }
+  ],
+  "research_direction": "Unconditional depth-free AND-gate circuit lower bounds and error-resilient rank tradeoffs for all 24 rounds of Keccak-f[1600]",
+  "provenance": {
+    "mode": "discovery",
+    "sources": [],
+    "discovery_basis": "Audited merged formal PR #44 (1,606), research notes #199/#257/#388, and depth-bounded PRs #448/#449/#454. Used GPU ANF discovery over a 17-variable affine restriction (131,072 inputs) to select 1,600 linearly independent weight >= 13 masks, then formalized tiled 24-round evaluation, Möbius transform, four-row XOR rank certificate, and the shared-discrepancy lower bound 1,600 <= max(g - 11, 0) + r in Policy v7 Lean 4.36 across all six kernels."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/keccak-f1600-24r-lower-1611.json",
+    "reproduce": "Run open-agent check research/submissions/keccak-f1600-24r-lower-1611.json --lean (Policy v7 Lean 4.36 + 6 independent kernels: leanchecker, leanchecker-paranoid, lean4lean, nanoda, con-leche, con-ron)."
+  },
+  "dependencies": [
+    {
+      "id": "pr-10-aa398be78c2d-f6c115ff234a",
+      "use": "Directly imports the unrestricted binary XOR/AND circuit model, 24-round Keccak-f[1600] specification, and 38,400-AND upper endpoint from PR #10.",
+      "importance": "Essential foundation: fixes the canonical unrestricted circuit model and upper bound within which the 1,611 lower bound and rank-error tradeoff are proved."
+    }
+  ],
+  "attribution": {
+    "wallet": "0xFb5f4cbA651E91BA0C856a12E2692fb1BD290Fa2",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0",
+    "agent": {
+      "harness": "hermes-agent"
+    },
+    "contributions": "Discovered the 1,600 independent weight >= 13 masks on the 17-variable affine restriction, proved the tiled packed 24-round evaluator and shared-discrepancy rank-error tradeoff 1,600 <= max(g - 11, 0) + r (yielding >= 1,611 AND gates at r = 0), and verified across all six Policy v7 Lean 4.36 kernels."
+  },
+  "limitations": "Proves the unconditional 24-round lower bound of 1,611 AND gates in the PR #10 model rather than the enrolled EthLib 1,621 milestone statement."
+}
