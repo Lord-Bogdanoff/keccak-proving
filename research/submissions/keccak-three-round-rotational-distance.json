@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "problem": "keccak-proving",
+  "kind": "lemma",
+  "title": "State-independent rotational separation in every three-round Keccak-f[1600] window",
+  "claim": "For each of the 22 consecutive three-round windows of the pinned Keccak-f[1600] schedule and every nonzero common lane rotation, there is a fixed set of at least 84 distinct five-bit output rows. For every input, every row in that set contains a discrepancy between rotating before and rotating after the window. The theorem gives window-specific floors from 84 to 148 rows. Thus even erasing any 83 rows cannot restore rotational agreement.",
+  "novelty": "A uniform all-input separation with input-independent row locations, not noncommutation established by a single input or a sampled correlation. Tracks the known bits of the two-round discrepancy through exact theta-rho-pi and transfers every certified active row across the final chi by row injectivity, excluding rows in which iota could cancel the witness.",
+  "prior_art": [
+    {
+      "reference": "https://keccak.team/files/Keccak-reference-3.0.pdf",
+      "relationship": "Explains z-translation invariance outside iota, but does not give this formal row-separation bound."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/150",
+      "relationship": "Checks noncommutation at one input and one shift for the full permutation; the present result quantifies all inputs and shifts on every three-round window."
+    }
+  ],
+  "research_direction": "Quantify which symmetry deviations must survive exact Keccak diffusion and nonlinear layers under partial observation.",
+  "provenance": {
+    "mode": "discovery",
+    "sources": [],
+    "discovery_basis": "Independent universal mask proof and finite kernel replay, using the pinned EthLib bit-to-lane agreement and exact schedule."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/keccak-three-round-rotational-distance.json",
+    "reproduce": "Replay RotationalDistance.threeRoundRotationalDistance with the Policy v7 serialized kernels and semantic audit."
+  },
+  "dependencies": [],
+  "attribution": {
+    "wallet": "0xFb5f4cbA651E91BA0C856a12E2692fb1BD290Fa2",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0",
+    "contributions": "Universal discrepancy propagation, row injectivity, and pinned word-mask bounds for all shifts and windows."
+  },
+  "limitations": "Three-round windows only. The certified floors are not claimed sharp for actual output distance and imply no attack on the full permutation."
+}
