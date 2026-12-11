@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "problem": "keccak-proving",
+  "kind": "lemma",
+  "title": "Exactly 218 masked-lane chunk reads for fused chi/iota in all 24 EthLib Keccak rounds",
+  "claim": "With at most 524,229 rows per full Cartesian lookup table, an optimal mixed five/seven-symbol partition of the iota lane costs exactly 218 chunk reads across the 24 pinned round constants. The same partitions enforce a unique modular trace ending at keccakF for every input. Carry-free, unreduced decoding has sharp radix and modulus thresholds, with explicit undersized-base counterexamples.",
+  "novelty": "At the same table-height budget, uniform fused cuts cost 264 masked-lane reads; separate five-symbol chi and three-symbol iota cuts cost 336. The mixed schedule attains 218, with a per-round lower certificate against all legal partitions. These are logical table memberships, not Halo2 rows.",
+  "prior_art": [
+    {
+      "reference": "scroll-tech/zkevm-circuits@18f5bc2, keccak_circuit/param.rs",
+      "relationship": "Uses five- and seven-symbol chi tables. The tables are not new; the constant-dependent optimum for the 24 EthLib rounds is the result."
+    },
+    {
+      "reference": "NethermindEth/halo2-fv, Scroll Keccak soundness; keccak-proving #487, #488, #490",
+      "relationship": "Circuit soundness, Boolean GKR, XOR minima and syndrome bounds do not compute this mixed table-read minimum."
+    }
+  ],
+  "research_direction": "Concrete lookup-query costs for prime-field Keccak.",
+  "provenance": {
+    "mode": "discovery",
+    "sources": [],
+    "discovery_basis": "Constructed optimal cuts and shortest-path dual certificates; reconstructed the full trace from the modular equations."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/sparse-radix-keccak-field-trace.json",
+    "reproduce": "pnp check research/submissions/sparse-radix-keccak-field-trace.json --lean"
+  },
+  "dependencies": [],
+  "attribution": {
+    "wallet": "0xFb5f4cbA651E91BA0C856a12E2692fb1BD290Fa2",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0",
+    "contributions": "Designed the parametric relation, proved its sharpness and trace uniqueness, and independently tested packed execution."
+  },
+  "limitations": "Only two shared Cartesian alphabets: long chunks require zero mask. Constant-specific tables, noncontiguous layouts and different keys are outside the lower bound. No measured speedup, deployed circuit verification, or unrestricted gate bound. Rho/pi are wiring."
+}
