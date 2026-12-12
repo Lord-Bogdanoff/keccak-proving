@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "problem": "keccak-proving",
+  "kind": "lemma",
+  "title": "Eight shared Keccak chi rows: sharp ordered witness and pooled multiplicity costs for any batch of 24-round permutations",
+  "claim": "Let N=7680B. A universal chi bank with cyclic output routing, at most T entries, W q-ary columns retaining all ordered key/shift pairs and M separately readable q-ary columns retaining the pooled key histogram exists iff T>=8, q^W>=32^N and q^M>=choose(N+7,N). The same bank implements EthLib keccakF on every lane input in the batch. For B>0 the minimum setup per permutation is 8/B entries; divide the least feasible W and M by B for the amortized column costs.",
+  "novelty": "Cyclic routing cuts the setup from 32 full responses to eight without reducing ordered entropy. Even an oversized bank must realize the whole eight-bin histogram simplex: pull eight inequivalent outputs back through chi and lift their distinct keys to multisets. One bank attains all three bounds together.",
+  "prior_art": [
+    {
+      "reference": "Keccak-proving #592, #577 and #324",
+      "relationship": "SIMD correction words, weighted residual histograms and chi shift symmetry are related. Here the objects are full-row cyclic responses and lossless unweighted batch counts, not linear sketches."
+    }
+  ],
+  "research_direction": "Shared lookup tables for Keccak trace witnesses",
+  "provenance": {
+    "mode": "discovery",
+    "sources": [],
+    "discovery_basis": "Combined five-bit necklace representatives with symmetric powers and a lane refinement. Checked the supplied track digest, not an exhaustive literature search."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/keccak-necklace-batch.json",
+    "reproduce": "Run the policy v7 Lean 4.36 bundle verifier on NecklaceBank.frontier."
+  },
+  "dependencies": [],
+  "attribution": {
+    "wallet": "0xFb5f4cbA651E91BA0C856a12E2692fb1BD290Fa2",
+    "contributions": "AI-assisted model design, Lean proof and verification.",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0"
+  },
+  "limitations": "Independent row cuts, not just reachable trajectories. Counts one routed read per site. Separate lossless codecs are unrestricted; packing time, routing constraints and cryptographic argument costs are not bounded."
+}
