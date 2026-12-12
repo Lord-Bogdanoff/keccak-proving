@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "problem": "keccak-proving",
+  "kind": "construction",
+  "title": "Two-byte EthLib Keccak-256 with 137 ANDs through two layers and 33,993 for the digest",
+  "claim": "For every two-byte message, one shared XOR-AND circuit computes all 32 bytes of EthLib keccak256 with at most 33,993 binary ANDs. Reachability is encoded by universal induction over wire pools, starting from the 16 message bits with free constants and XOR, then adjoining parallel banks of products at unit cost per output. The digest uses the first 256 state bits in EthLib outputByte order.",
+  "novelty": "After theta, rho and pi only the chi output at (3,0,15) can have two nonconstant factors in layer zero. The resulting 17 generators survive the next linear map. A cyclic orientation of their 136 unordered pairs supplies every product of affine forms in layer one. This replaces two full layers by 1+136 gates, followed by 21 full layers and 256 final gates.",
+  "prior_art": [
+    {
+      "reference": "keccak-proving #615 and #745",
+      "relationship": "Related digest pruning and fixed-bit first-layer savings. Here a second-layer shared product basis is proved sufficient for the two-byte domain."
+    }
+  ],
+  "research_direction": "Short Keccak inputs and shared quadratic product bases",
+  "provenance": {
+    "mode": "discovery",
+    "sources": [],
+    "discovery_basis": "Derived from the pinned EthLib rotation and padding definitions and checked by Lean. Comparison was limited to the supplied track digest and API, not a global priority search."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/keccak-two-byte-pair-bank.json",
+    "reproduce": "Check Main.shortHash in the attached Lean 4.36 bundle under the pinned full Lean policy v7."
+  },
+  "dependencies": [],
+  "attribution": {
+    "wallet": "0xFb5f4cbA651E91BA0C856a12E2692fb1BD290Fa2",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0",
+    "contributions": "AI-assisted circuit design, Lean formalization and verification."
+  },
+  "limitations": "Only two-byte messages. This is not a better bound for the 64-byte function. No optimality, XOR count or practical prover runtime is claimed."
+}
