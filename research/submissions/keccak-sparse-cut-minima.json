@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "problem": "keccak-proving",
+  "kind": "lemma",
+  "title": "Sharp separated binary CCS costs for Keccak-f[1600]: 76,800 output columns and 614,400 variable nonzeros",
+  "claim": "For all 24 independent EthLib cuts, materialize pi(rho(theta(a))) and chi(b) in a common Boolean witness using arbitrary output addresses. Each bit uses one linear row and one linear-plus-product row with two affine factors. Across all duplicate-free binary supports, even spanning different stages, at least 76,800 slots and 614,400 variable entries including output pivots are necessary. One layout attains both; chaining its sparse evaluations with iota equals EthLib permutation on every state.",
+  "novelty": "Output addresses need not be distinct. Even-parity column probes separate diffusion coordinates after undoing the pi and rho addresses; singleton probes separate chi. Basis evaluation forces all eleven diffusion taps, while three sensitivity tests force three chi reads across the factors and linear term. These independent obstructions hold simultaneously.",
+  "prior_art": [
+    {
+      "reference": "Keccak-proving #606 and #607",
+      "relationship": "These concern rho and iota coding budgets, not simultaneous output aliasing and matrix sparsity for both bitwise cuts."
+    },
+    {
+      "reference": "EthLib KeccakBits, FIPS 202 algorithms 1 through 6",
+      "relationship": "Supplies the reference maps and permutation, not the matrix lower bounds."
+    }
+  ],
+  "research_direction": "Sparse binary constraints for Keccak traces",
+  "provenance": {
+    "mode": "discovery",
+    "sources": [],
+    "discovery_basis": "Derived from the pinned bit definitions. Comparison limited to available track digest entries; no exhaustive priority search."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/keccak-sparse-cut-minima.json",
+    "reproduce": "Check Main.sparseCuts with the pinned Lean 4.36 formal verifier and six kernels."
+  },
+  "dependencies": [],
+  "attribution": {
+    "wallet": "0xFb5f4cbA651E91BA0C856a12E2692fb1BD290Fa2",
+    "contributions": "AI-assisted formulation, Lean proof, and verification.",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0"
+  },
+  "limitations": "Direct output slots on independently testable cuts only. Input banks, affine offsets and iota are uncharged. Not a bound for coded outputs, auxiliary factorizations, reachable traces alone or arbitrary CCS."
+}
