@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "problem": "keccak-proving",
+  "kind": "lemma",
+  "title": "Sharp two-axis Booleanity and five-bit packing audit for 38,400 Keccak witness cells",
+  "claim": "For q = 2130706433^5 and arbitrary five linear packing coefficients, fix one field word and five field entries per (step,y,z) in 24 x 5 x 64. Form six residuals: word minus the linear packing, then x(1-x) for each entry. Mix with one uniform six-vector shared by all rows, then take a dot product with an independent uniform row vector. For Booleanity faults alone, packing faults alone, or both, the greatest probability of a zero result is (2q-1)/q^2. RowAudit.sharp states this as a scaled integer count over all tapes.",
+  "novelty": "Counts both ways to escape detection without adding their intersection twice. Repeating a constant row attains the maximum in each fault class: use a nonbinary constant or zero for all bits, and add one to each correct packed word exactly when a packing fault is required.",
+  "prior_art": [
+    {
+      "reference": "Keccak-proving I-D, Annex C; Boolean packing collision draft #304",
+      "relationship": "Motivates the packing boundary. This lemma instead tests field-valued entries and a separately committed word under an explicit two-axis random linear test."
+    }
+  ],
+  "research_direction": "I-D: Keccak Booleanity and packing soundness",
+  "provenance": {
+    "mode": "discovery",
+    "sources": [],
+    "discovery_basis": "Derived by translating challenge vectors along a nonzero coordinate and bounding the simultaneous vanishing set by a single row kernel. The extremizers make those two sets identical."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/keccak-two-axis-row-audit.json",
+    "reproduce": "Check the version 2 Lean bundle with policy 7 and select RowAudit.sharp."
+  },
+  "dependencies": [],
+  "attribution": {
+    "wallet": "0xFb5f4cbA651E91BA0C856a12E2692fb1BD290Fa2",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0",
+    "contributions": "AI-assisted derivation, Lean formalization and verification of the sharp counting result."
+  },
+  "limitations": "A standalone committed-table test, not a transcription of the pinned verifier. Assumes independent uniform vectors, not MLE weights, powers of a single challenge or Fiat-Shamir. Does not establish GKR, PCS, permutation validity or end-to-end Annex C soundness."
+}
