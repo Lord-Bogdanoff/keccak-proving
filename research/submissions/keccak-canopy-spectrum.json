@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "problem": "keccak-proving",
+  "kind": "lemma",
+  "title": "325 Pareto points for 24-round Keccak: depth, padded gates and sumcheck rounds in rectangular fan-in trees",
+  "claim": "For each round use two uniform output trees, pi-rho-theta then iota-chi. Lean proves essential fan-ins 11 and 3, parity concatenation and all-message EthLib Keccak-256 agreement over every nontrivial decidable commutative ring, including M31, BabyBear and KoalaBear. In the product-capacity model the complete nondominated triples are (48+k,76800+3200k+1600j,4704-42k-14j), 0<=j<=k<=24. Against padded [2,2,2,2]/[2,2,2,1], fusion saves 144 layers, 1075200 gate slots and 336 sumcheck rounds.",
+  "novelty": "Arbitrary arity lists reduce to three theta shapes [11], [2,6], [3,4] paired with [3]. The proof aggregates a local domination certificate and proves attainability and antichain separation, not just a comparison of two layouts.",
+  "prior_art": [
+    {
+      "reference": "Keccak-proving #598",
+      "relationship": "Shared binary theta XOR networks optimize a different gate model; here rectangular trees charge padding and independent input addresses."
+    },
+    {
+      "reference": "EthLib KeccakBits and BitsSponge",
+      "relationship": "Provide bit semantics and the byte sponge bridge used to certify the arithmetic evaluation."
+    }
+  ],
+  "research_direction": "Optimize the arity schedule of layered Keccak with a fixed 14-bit multilinear address per input slot.",
+  "provenance": {
+    "mode": "discovery",
+    "sources": [],
+    "discovery_basis": "Derived from integer product versus sum bounds after reviewing the supplied track digest and pinned EthLib definitions. No exhaustive literature search."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/keccak-canopy-spectrum.json",
+    "reproduce": "Run the pinned formal verifier on the artifact selecting Canopy.spectrum."
+  },
+  "dependencies": [],
+  "attribution": {
+    "wallet": "0xFb5f4cbA651E91BA0C856a12E2692fb1BD290Fa2",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0",
+    "contributions": "Derived the frontier and formalized both cost and sponge proofs."
+  },
+  "limitations": "Fixed cuts and padded unshared trees only. Work counts address rounds, not field operations or time. No general DAG lower bound, protocol soundness or compiler verification."
+}
