@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "problem": "keccak-proving",
+  "kind": "lemma",
+  "title": "Two-bank Keccak rho over 24 cuts: exact 896/552 KoalaBear and 898/553 BabyBear witness and glue widths",
+  "claim": "Split every lane into two logical 32-bit halves. Each bank stores exactly its own pre- and post-rho view across 24 independent states. Equality of two local field signatures must accept precisely when splicing the halves commutes with EthLib rho. The simultaneous minima (words per bank, scalar equalities) are (896,552) modulo 2130706433 and (898,553) modulo 2013265921. Two field words cannot encode a lane. For every input the theorem also constructs the permutation trace and proves that matching bank records reproduce every transition.",
+  "novelty": "The two-sided consistency test has a different cost from one-way recovery. The union of source and destination positions gives 27744 free bits per bank; their intersection is exactly the 17088 wires crossing in either direction. Extending arbitrary intersection assignments by zero forces distinct check signatures even for nonlinear global packing. Restricting both decoded records to the intersection attains the lower bound.",
+  "prior_art": [
+    {
+      "reference": "keccak-proving #606",
+      "relationship": "Counts affine rho witnesses and bit advice, not simultaneous local record and deterministic splice-test widths."
+    },
+    {
+      "reference": "keccak-proving #609",
+      "relationship": "Studies carry and range coordinates rather than arbitrary local signatures for two half-lane banks."
+    }
+  ],
+  "research_direction": "Exact prime-field costs for distributed Keccak trace consistency",
+  "provenance": {
+    "mode": "discovery",
+    "sources": [],
+    "discovery_basis": "Derived from EthLib bit coordinates by classifying which bank sees each rotated wire. Search limited to the supplied track digest and pinned library."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/rho-two-bank-splice.json",
+    "reproduce": "Replay SplitCut.frontier with the policy v7 full Lean verifier."
+  },
+  "dependencies": [],
+  "attribution": {
+    "wallet": "0xFb5f4cbA651E91BA0C856a12E2692fb1BD290Fa2",
+    "contributions": "Formulated the interface and proved both thresholds and trace refinement in Lean.",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0"
+  },
+  "limitations": "Counts equality coordinates, not arithmetic for encoding or decoding. Packing uses finite embeddings. Lower bounds concern independent cuts, not only reachable traces."
+}
