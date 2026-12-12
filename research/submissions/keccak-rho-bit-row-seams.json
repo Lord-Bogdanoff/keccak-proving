@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "problem": "keccak-proving",
+  "kind": "lemma",
+  "title": "Keccak rho on bit rows: exactly 36,864 moved wires, 24 shared permutations and 5 nonlinear or 24 affine wrap selectors",
+  "claim": "For every p,s, index rows by a step in Fin 24 and a bit in Fin 64. Each lane may independently choose at each row from identity and p shared permutations of the 64 bit positions. Require source + rhoOffset = output + 64 times a wrap flag decoded from s Boolean columns. Such wiring realizing EthLib rho on arbitrary states and the complete Keccak-f[1600] fold exists iff p >= 24 and s >= 5. Every direct rho routing moves exactly 36,864 lane bits over those steps. Affine XOR decoding of the wrap flags is possible iff s >= 24.",
+  "novelty": "Distinct offsets force different sources even if the bank contains arbitrary permutations and routing choices vary by row. The 25 wrap vectors admit a five-bit interval label, but consecutive differences isolate every active lane. Toggling those differences forces an affine decoder to cover the entire 24-bit cube.",
+  "prior_art": [
+    {
+      "reference": "Keccak-proving #606 and #607",
+      "relationship": "These concern rho witness compression and iota schedules. Here the objects are row permutations and the wrap flags for integer copy addresses, not data witnesses or injected constants."
+    }
+  ],
+  "research_direction": "Bit-interleaved permutation argument layout for Keccak",
+  "provenance": {
+    "mode": "discovery",
+    "sources": [],
+    "discovery_basis": "Derived the direct routing and interval jump bounds from pinned EthLib definitions. Compared against the supplied track digest only; no exhaustive priority search."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/keccak-rho-bit-row-seams.json",
+    "reproduce": "Run the policy v7 full Lean verifier on the bundle targeting Seam.optimal."
+  },
+  "dependencies": [],
+  "attribution": {
+    "wallet": "0xFb5f4cbA651E91BA0C856a12E2692fb1BD290Fa2",
+    "contributions": "AI-assisted construction, lower bounds and Lean proof.",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0"
+  },
+  "limitations": "Counts direct rho reads, not global grand products. Assumes explicit wrap decoding without separate row inputs. Does not price decoder gates or exclude layouts with implicit modular indexing."
+}
