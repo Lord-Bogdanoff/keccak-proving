@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "problem": "keccak-proving",
+  "kind": "lemma",
+  "title": "Seven graph points force full affine width for joint Keccak-256 absorption boundaries and pruned chi cuts",
+  "claim": "For any n-bit byte message with k padded blocks, the minimum binary bank admitting a global affine decoder for the independent local interface is n + 1600(k-1) + 3200(24k-1) + 576. Expose message bits and noninitial incoming states, both sides of every full chi cut, and five inputs plus four outputs per final digest row. The proof gives a coordinate packing, checks the 1088-bit injection with two fixed pad markers against zero-start EthLib absorbAll, and proves full and final projected readout equations.",
+  "novelty": "The encoder need not be linear and the decoder can mix every boundary with every cut. Two fixed row masks generate any output residual by two polar differences in parallel. Adding the requested graph point forces decoder surjectivity, including the asymmetric last cut. Counting just admissible traces would miss the entire output charge.",
+  "prior_art": [
+    {
+      "reference": "keccak-proving #615 and #601",
+      "relationship": "Boundary pruning and mixed absorption costs motivate this question. Here the converse concerns one globally mixed affine decoder for paired input/output row graphs and independent boundary data, not a nonlinear witness count alone."
+    },
+    {
+      "reference": "EthLib KeccakBits and BitsSponge",
+      "relationship": "Provide the bit permutation, absorption semantics and padding facts used in the refinement."
+    }
+  ],
+  "research_direction": "Sharp witness budgets for globally mixed Keccak trace interfaces",
+  "provenance": {
+    "mode": "discovery",
+    "sources": [],
+    "discovery_basis": "Derived complementary masks on the five-cycle and explicit linear partner maps for every residual, then lifted them simultaneously across complete and truncated cuts. No priority claim for polarization itself."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/keccak-seven-point-bank.json",
+    "reproduce": "Check Main.exactBank with the pinned Lean 4.36 policy v7 verifier."
+  },
+  "dependencies": [],
+  "attribution": {
+    "wallet": "0xFb5f4cbA651E91BA0C856a12E2692fb1BD290Fa2",
+    "contributions": "AI-assisted construction and Lean verification of the joint bank theorem.",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0"
+  },
+  "limitations": "Independent local cuts, not reachable traces only. This does not lower-bound arbitrary digest circuits or nonlinear decoders."
+}
