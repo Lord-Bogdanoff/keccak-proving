@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "problem": "keccak-proving",
+  "kind": "lemma",
+  "title": "Two 16-variable restrictions witness top degree on at least 1,170 Keccak output bits after four steps",
+  "claim": "There exist two assignments of the 1600 input positions to 16 Boolean variables such that, after composing EthLib.Cryptography.Models.KeccakBits.round at indices 0,1,2,3, at least 1170 distinct output coordinates have nonzero sixteenth difference at zero on one or both assignments. Lean counts the union, not the sum of support sizes. The difference XORs the full Boolean cube; any monomial missing a variable cancels in pairs. Since identifying input variables cannot raise degree, each detected coordinate has degree at least 16.",
+  "novelty": "The two shared probes cover at least 1170 coordinates versus the reported 854 in #671. A packed truth table for each state bit allows kernel evaluation of both complete cubes without assuming coefficient data or a correspondence to an external implementation.",
+  "prior_art": [
+    {
+      "reference": "keccak-proving #671",
+      "relationship": "Earlier 854-coordinate benchmark; no proof terms reused."
+    },
+    {
+      "reference": "keccak-proving #564",
+      "relationship": "The all-mask degree result concerns arbitrary masks rather than the coverage achievable with just two fixed variable identifications."
+    }
+  ],
+  "research_direction": "I-B: shared higher derivatives for Keccak degree bounds",
+  "provenance": {
+    "mode": "discovery",
+    "sources": [],
+    "discovery_basis": "Constructed two deterministic coordinate colorings and proved the packed evaluator and XOR reduction correct directly against the pinned model."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/keccak-two-cubes-1170.json",
+    "reproduce": "Check Main.coverage in the wrapped Lean 4.36 bundle with the pinned Policy v7 kernels and statement audit."
+  },
+  "dependencies": [],
+  "attribution": {
+    "wallet": "0xFb5f4cbA651E91BA0C856a12E2692fb1BD290Fa2",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0",
+    "contributions": "AI-assisted construction, Lean proof and kernel verification of the two-probe certificate."
+  },
+  "limitations": "The formal statement counts nonzero differences, not linearly independent outputs. It does not optimize the probes, address other windows or prove an AND count. The ANF interpretation is explanatory."
+}
