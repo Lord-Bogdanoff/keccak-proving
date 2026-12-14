@@ -1,0 +1,32 @@
+{
+  "schema_version": 3,
+  "problem": "keccak-proving",
+  "kind": "lemma",
+  "title": "Uniform multiplier spaces and adaptive prefix collapse for Keccak-f[1600] XOR-AND circuits",
+  "claim": "Let A be a binary signal space containing one on a finite nonempty domain. In a k-AND program with free A and XOR, fix the first p+1 gates. There is one C inside A containing one of dimension min(dim A,p+3). Every prefix wire times any l members of C has A-degree at most p+2+floor(l/2). Multiplying a wire by signed operand literals across the prefix costs at most p+2 plus the number of doubly marked gates. If an adaptive sequence of affine operand or operand-sum tests misses a target tuple, p equations suffice on a nonempty cell to make every prefix wire agree with a member of A. For k<=1600+p, any 1600 selected EthLib permutation outputs available at k have a nonempty XOR in that prefix. A separate 22-fold face parity on 25 bits is constant exactly when the three transverse tester coefficients vanish.",
+  "novelty": "Backward elimination tracks the dimension of a light subspace while charging other forms twice. The same prefix witnesses apply before choosing the output parity. At p=20 on a 25-cube this gives 22 nonconstant directions modulo constants, alongside signed operand tests and a one-equation saving on a missed branch.",
+  "prior_art": [
+    {
+      "reference": "EthLib.Cryptography.Proofs.Models.KeccakBits and the XOR-AND degree bound",
+      "relationship": "Uses the pinned 24-step permutation directly. Extends scalar degree accounting to simultaneous products and common affine restrictions."
+    }
+  ],
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/adaptive-uniform-mc.json",
+    "reproduce": "Replay Adaptive.keccakF1600 with the pinned Policy v7 full Lean verifier."
+  },
+  "dependencies": [],
+  "attribution": {
+    "wallet": "0xFb5f4cbA651E91BA0C856a12E2692fb1BD290Fa2",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0",
+    "contributions": "AI-assisted mathematical integration, Lean formalization and verification."
+  },
+  "limitations": "The face example is a product, not Keccak. No separating cube or unconditional 1621-gate lower bound is asserted.",
+  "research_direction": "Unrestricted multiplicative complexity",
+  "provenance": {
+    "mode": "discovery",
+    "sources": [],
+    "discovery_basis": "Formal mathematical derivation and machine-checked Lean 4.36 verification of uniform multiplier spaces, signed operand degree bounds, adaptive prefix collapse, and codimension-three face sharpness for Keccak-f[1600]."
+  }
+}
